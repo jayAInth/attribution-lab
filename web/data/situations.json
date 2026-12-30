@@ -1,0 +1,174 @@
+[
+  {
+    "id": "balanced",
+    "title": "Fair test",
+    "story": "Channels reach everyone equally. Some work better than others.",
+    "rows": [
+      {
+        "name": "Paid search",
+        "credit": "21.1%",
+        "range": "18.0% to 24.5%",
+        "truth": "29.1%"
+      },
+      {
+        "name": "Email",
+        "credit": "17.5%",
+        "range": "11.4% to 20.2%",
+        "truth": "13.9%"
+      },
+      {
+        "name": "Display",
+        "credit": "17.3%",
+        "range": "9.7% to 21.0%",
+        "truth": "5.3%"
+      },
+      {
+        "name": "Paid social",
+        "credit": "16.8%",
+        "range": "16.5% to 20.0%",
+        "truth": "16.1%"
+      },
+      {
+        "name": "Organic search",
+        "credit": "14.8%",
+        "range": "11.7% to 17.3%",
+        "truth": "20.2%"
+      },
+      {
+        "name": "Webinar",
+        "credit": "10.4%",
+        "range": "7.2% to 14.9%",
+        "truth": "15.4%"
+      }
+    ]
+  },
+  {
+    "id": "harvest",
+    "title": "Search takes the credit",
+    "story": "People who already want to buy search for the brand just before they do. Paid search is always there but causes very little. Webinars and social do the work earlier.",
+    "rows": [
+      {
+        "name": "Paid social",
+        "credit": "31.3%",
+        "range": "24.0% to 32.5%",
+        "truth": "40.7%"
+      },
+      {
+        "name": "Display",
+        "credit": "21.9%",
+        "range": "13.2% to 27.3%",
+        "truth": "6.3%"
+      },
+      {
+        "name": "Webinar",
+        "credit": "14.1%",
+        "range": "13.6% to 16.9%",
+        "truth": "26.4%"
+      },
+      {
+        "name": "Email",
+        "credit": "13.6%",
+        "range": "13.2% to 16.9%",
+        "truth": "15.7%"
+      },
+      {
+        "name": "Paid search",
+        "credit": "8.5%",
+        "range": "1.5% to 15.1%",
+        "truth": "4.2%"
+      },
+      {
+        "name": "Organic search",
+        "credit": "6.2%",
+        "range": "3.7% to 9.2%",
+        "truth": "6.7%"
+      }
+    ]
+  },
+  {
+    "id": "slow",
+    "title": "Slow decisions",
+    "story": "Early channels start the decision, but the purchase follows about 25 days later. Reminder emails fill the gap.",
+    "rows": [
+      {
+        "name": "Organic search",
+        "credit": "24.3%",
+        "range": "17.8% to 31.6%",
+        "truth": "30.1%"
+      },
+      {
+        "name": "Paid social",
+        "credit": "18.5%",
+        "range": "11.9% to 24.7%",
+        "truth": "16.4%"
+      },
+      {
+        "name": "Webinar",
+        "credit": "16.8%",
+        "range": "12.8% to 21.0%",
+        "truth": "29.3%"
+      },
+      {
+        "name": "Email",
+        "credit": "14.7%",
+        "range": "3.6% to 31.1%",
+        "truth": "8.3%"
+      },
+      {
+        "name": "Display",
+        "credit": "12.7%",
+        "range": "7.9% to 16.3%",
+        "truth": "4.0%"
+      },
+      {
+        "name": "Paid search",
+        "credit": "11.5%",
+        "range": "9.6% to 13.1%",
+        "truth": "11.8%"
+      }
+    ]
+  },
+  {
+    "id": "no_effect",
+    "title": "Marketing does nothing",
+    "story": "No channel causes any sale. Everyone who buys would have bought anyway.",
+    "rows": [
+      {
+        "name": "Email",
+        "credit": "22.4%",
+        "range": "18.0% to 23.9%",
+        "truth": "0.0%"
+      },
+      {
+        "name": "Display",
+        "credit": "20.8%",
+        "range": "18.9% to 20.9%",
+        "truth": "0.0%"
+      },
+      {
+        "name": "Paid social",
+        "credit": "17.0%",
+        "range": "15.3% to 17.4%",
+        "truth": "0.0%"
+      },
+      {
+        "name": "Organic search",
+        "credit": "10.6%",
+        "range": "10.4% to 13.8%",
+        "truth": "0.0%"
+      },
+      {
+        "name": "Paid search",
+        "credit": "7.5%",
+        "range": "2.2% to 12.0%",
+        "truth": "0.0%"
+      },
+      {
+        "name": "Webinar",
+        "credit": "7.2%",
+        "range": "5.3% to 8.4%",
+        "truth": "0.0%"
+      }
+    ]
+  }
+]
