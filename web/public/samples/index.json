@@ -1,0 +1,66 @@
+[
+ {
+  "id": "balanced",
+  "title": "Fair test",
+  "story": "Channels reach everyone equally. Some work better than others.",
+  "contacts": 1500,
+  "true_incremental_cents": {
+   "display": 1805375,
+   "email": 4763890,
+   "organic_search": 6958043,
+   "paid_search": 10000115,
+   "paid_social": 5528415,
+   "webinar": 5305019
+  },
+  "true_expected_cents": 41500357,
+  "true_baseline_cents": 3816964
+ },
+ {
+  "id": "harvest",
+  "title": "Search takes the credit",
+  "story": "People who already want to buy search for the brand just before they do. Paid search is always there but causes very little. Webinars and social do the work earlier.",
+  "contacts": 1500,
+  "true_incremental_cents": {
+   "display": 1524844,
+   "email": 3819779,
+   "organic_search": 1625574,
+   "paid_search": 1021171,
+   "paid_social": 9885622,
+   "webinar": 6401078
+  },
+  "true_expected_cents": 48291841,
+  "true_baseline_cents": 22481020
+ },
+ {
+  "id": "slow",
+  "title": "Slow decisions",
+  "story": "Early channels start the decision, but the purchase follows about 25 days later. Reminder emails fill the gap.",
+  "contacts": 1500,
+  "true_incremental_cents": {
+   "display": 1330723,
+   "email": 2738456,
+   "organic_search": 9911854,
+   "paid_search": 3887023,
+   "paid_social": 5412103,
+   "webinar": 9655412
+  },
+  "true_expected_cents": 39660943,
+  "true_baseline_cents": 3811724
+ },
+ {
+  "id": "no_effect",
+  "title": "Marketing does nothing",
+  "story": "No channel causes any sale. Everyone who buys would have bought anyway.",
+  "contacts": 1500,
+  "true_incremental_cents": {
+   "display": 0,
+   "email": 0,
+   "organic_search": 0,
+   "paid_search": 0,
+   "paid_social": 0,
+   "webinar": 0
+  },
+  "true_expected_cents": 22141908,
+  "true_baseline_cents": 22141908
+ }
+]

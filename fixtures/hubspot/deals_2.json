@@ -1,0 +1,66 @@
+{
+ "results": [
+  {
+   "id": "9004",
+   "properties": {
+    "amount": null,
+    "closedate": "2026-04-20T10:00:00Z",
+    "createdate": null,
+    "hs_is_closed_won": "true",
+    "deal_currency_code": null,
+    "hs_object_id": "9004"
+   },
+   "createdAt": "2026-01-01T00:00:00Z",
+   "updatedAt": "2026-05-01T00:00:00Z",
+   "archived": false,
+   "associations": {
+    "contacts": {
+     "results": [
+      {
+       "id": "103",
+       "type": "deal_to_contact"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9005",
+   "properties": {
+    "amount": "10",
+    "closedate": "2026-04-20T10:00:00Z",
+    "createdate": null,
+    "hs_is_closed_won": "true",
+    "deal_currency_code": null,
+    "hs_object_id": "9005"
+   },
+   "createdAt": "2026-01-01T00:00:00Z",
+   "updatedAt": "2026-05-01T00:00:00Z",
+   "archived": false
+  },
+  {
+   "id": "9006",
+   "properties": {
+    "amount": "250",
+    "closedate": "2026-04-21T10:00:00Z",
+    "createdate": null,
+    "hs_is_closed_won": "true",
+    "deal_currency_code": null,
+    "hs_object_id": "9006"
+   },
+   "createdAt": "2026-01-01T00:00:00Z",
+   "updatedAt": "2026-05-01T00:00:00Z",
+   "archived": false,
+   "associations": {
+    "contacts": {
+     "results": [
+      {
+       "id": "103",
+       "type": "deal_to_contact"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

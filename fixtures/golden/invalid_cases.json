@@ -1,0 +1,14 @@
+{
+  "about": "Files that must be refused, with the line and code of every problem.",
+  "cases": [
+    {"name": "empty", "csv": "", "problems": [[1, "empty_file"]]},
+    {"name": "missing column", "csv": "contact_id,event\nc,touch\n", "problems": [[1, "missing_column"]]},
+    {"name": "repeated column", "csv": "contact_id,event,timestamp,event\n", "problems": [[1, "repeated_column"]]},
+    {"name": "broken quotes", "csv": "contact_id,timestamp,event\n\"c,2026-01-01T00:00:00Z,touch\n", "problems": [[2, "bad_csv"]]},
+    {"name": "every row problem is reported", "csv": "contact_id,timestamp,event,channel,deal_id,amount,currency\nc,2026-01-01T00:00:00,touch,a,,,\nc,01/02/2026,touch,a,,,\nc,2026-02-30T00:00:00Z,touch,a,,,\nc,2026-01-01T00:00:00Z,click,a,,,\n,2026-01-01T00:00:00Z,touch,a,,,\nc,2026-01-01T00:00:00Z,won,,,5,\nc,2026-01-01T00:00:00Z,won,,D1,\"1.234,56\",\nc,2026-01-01T00:00:00Z,won,,D1,-5,\nc,2026-01-01T00:00:00Z,won,,D1,,\nc,2026-01-01T00:00:00Z,won,,D1,1.999,\nc,2026-01-01T00:00:00Z,won,,D1,500,JPY\nc,2026-01-01T00:00:00Z,touch\n", "problems": [[2, "no_timezone"], [3, "bad_timestamp"], [4, "bad_timestamp"], [5, "bad_event"], [6, "missing_contact"], [7, "missing_deal_id"], [8, "bad_amount"], [9, "bad_amount"], [10, "bad_amount"], [11, "bad_amount"], [12, "bad_currency"], [13, "column_count"]]},
+    {"name": "mixed currency", "csv": "contact_id,timestamp,event,deal_id,amount,currency\nc,2026-01-01T00:00:00Z,won,D1,5,EUR\nc,2026-01-01T00:00:00Z,won,D2,5,USD\n", "problems": [[3, "mixed_currency"]]},
+    {"name": "same deal twice", "csv": "contact_id,timestamp,event,deal_id,amount\nc,2026-01-01T00:00:00Z,won,D1,5\nc,2026-01-01T00:00:00Z,won,D1,5\n", "problems": [[3, "duplicate_deal"]]},
+    {"name": "refund problems", "csv": "contact_id,timestamp,event,deal_id,amount\nc,2026-01-03T00:00:00Z,refund,D9,5\nc,2026-01-03T00:00:00Z,refund,D1,3\nc,2026-01-03T00:00:00Z,refund,D1,3\nc,2026-01-01T00:00:00Z,refund,D1,1\nx,2026-01-03T00:00:00Z,refund,D1,1\nc,2026-01-02T00:00:00Z,won,D1,5\n", "problems": [[2, "refund_without_deal"], [4, "refund_too_large"], [5, "refund_before_sale"], [6, "contact_mismatch"]]},
+    {"name": "deal with two contacts", "csv": "contact_id,timestamp,event,deal_id,amount\nx,2026-01-01T00:00:00Z,opportunity,D1,\nc,2026-01-02T00:00:00Z,won,D1,5\n", "problems": [[3, "contact_mismatch"]]}
+  ]
+}

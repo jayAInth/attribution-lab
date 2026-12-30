@@ -1,0 +1,11 @@
+[
+  {"id": "first_touch", "label": "First touch", "rule": "All credit goes to the first touch in the look-back window."},
+  {"id": "last_touch", "label": "Last touch", "rule": "All credit goes to the last touch before the sale."},
+  {"id": "linear", "label": "Linear", "rule": "Every touch gets the same credit."},
+  {"id": "time_decay", "label": "Time decay", "rule": "A touch loses half its weight for every half-life (7 days by default) between it and the last touch."},
+  {"id": "position_based", "label": "Position-based", "rule": "40% to the first touch, 40% to the last touch, 20% shared by the touches between them."},
+  {"id": "w_shaped", "label": "W-shaped", "rule": "30% each to the first touch, the touch that led to the lead and the touch that led to the opportunity. 10% shared by the rest."},
+  {"id": "full_path", "label": "Full path", "rule": "22.5% each to the first touch, the lead touch, the opportunity touch and the last touch before the sale. 10% shared by the rest."},
+  {"id": "markov", "label": "Markov removal", "rule": "Builds a map of how people move between channels, removes one channel at a time, and gives credit by how many sales the map loses."},
+  {"id": "shapley", "label": "Shapley", "rule": "Each sale is split equally between the different channels in its journey. This is the exact Shapley value when a group of channels is worth the sales made with only those channels."}
+]

@@ -1,0 +1,850 @@
+contact_id,timestamp,event,channel,deal_id,amount,currency,utm_source,utm_medium,utm_campaign
+p59,2026-04-17T02:30:00-05:30,touch,😀x,,,,news letter,google,"Spring, sale"
+p22,2026-05-01T00:00:00Z,refund,,p22-0,105.46,,,,
+p68,2026-01-15T01:30:00+02:00,touch,Ａ,,,,Google,Email,x
+p75,2026-04-07T00:30:00+02:00,touch,größe,,,,Google,organic,x
+p42,2026-04-02T01:30:00-05:30,touch,Paid Search,,,,linkedin,google,x
+p100,2026-05-01T00:00:00Z,refund,,p100-1,7942.22,,,,
+p24,2026-03-15T01:30:00+02:00,touch,,,,,Google,google,"Spring, sale"
+p59,2026-04-09T01:30:00-05:30,touch,,,,,Google,cpc,"Spring, sale"
+p25,2026-02-28T00:30:00Z,touch,Paid Search,,,,,Email,
+p78,2026-05-01T00:00:00Z,refund,,p78-1,0.01,,,,
+p12,2026-02-09T00:00:00Z,lead,,,,,,,
+p52,2026-02-22T00:30:00+02:00,touch,,,,,Google,,
+p62,2026-01-10T01:30:00+02:00,touch,Paid Search,,,,Google,,x
+p58,2026-01-23T01:30:00-05:30,touch,Ａ,,,,news letter,Email,
+p84,2026-04-08T12:00:00Z,won,,p84-1,4770.81,,,,
+p14,2026-05-01T00:00:00Z,refund,,p14-1,8458.65,,,,
+p29,2026-01-20T01:30:00Z,touch,paid-search,,,,Google,Email,
+p103,2026-04-07T12:00:00Z,won,,p103-1,3192.84,,,,
+p49,2026-03-12T00:00:00Z,opportunity,,p49-0,,,,,
+p105,2026-02-14T02:30:00Z,touch,😀x,,,,,google,x
+p9,2026-01-26T02:30:00-05:30,touch,Email,,,,,cpc,x
+p50,2026-04-15T12:00:00Z,won,,p50-1,9822.34,,,,
+p26,2026-03-15T01:30:00Z,touch,Ａ,,,,news letter,google,x
+p87,2026-01-18T02:30:00+02:00,touch,paid-search,,,,Google,Email,"Spring, sale"
+p87,2026-04-25T00:30:00-05:30,touch,,,,,,cpc,x
+p62,2026-03-21T02:30:00-05:30,touch,größe,,,,Google,organic,x
+p64,2026-05-01T00:00:00Z,refund,,p64-0,8306.38,,,,
+p28,2026-04-07T01:30:00Z,touch,webinar,,,,linkedin,cpc,"Spring, sale"
+p86,2026-04-28T12:00:00Z,won,,p86-0,6152.17,,,,
+p81,2026-04-12T00:30:00-05:30,touch,webinar,,,,,organic,"Spring, sale"
+p53,2026-03-17T02:30:00Z,touch,😀x,,,,linkedin,cpc,x
+p57,2026-04-20T12:00:00Z,won,,p57-1,1843.06,,,,
+p104,2026-03-07T00:00:00Z,opportunity,,p104-0,,,,,
+p106,2026-02-09T01:30:00-05:30,touch,größe,,,,,Email,x
+p18,2026-04-04T12:00:00Z,won,,p18-1,8251.02,,,,
+p83,2026-05-01T00:00:00Z,refund,,p83-0,8613.45,,,,
+p54,2026-03-05T01:30:00-05:30,touch,Paid Search,,,,,cpc,x
+p58,2026-03-11T00:30:00Z,touch,Paid Search,,,,Google,google,
+p72,2026-04-19T02:30:00-05:30,touch,größe,,,,news letter,organic,x
+p11,2026-01-09T00:30:00Z,touch,größe,,,,linkedin,organic,
+p40,2026-03-01T00:00:00Z,opportunity,,p40-0,,,,,
+p18,2026-01-20T02:30:00Z,touch,Ａ,,,,linkedin,organic,"Spring, sale"
+p39,2026-03-19T01:30:00Z,touch,webinar,,,,Google,,x
+p73,2026-03-22T00:00:00Z,opportunity,,p73-1,,,,,
+p43,2026-04-07T01:30:00Z,touch,webinar,,,,,google,"Spring, sale"
+p37,2026-01-03T02:30:00+02:00,touch,😀x,,,,linkedin,organic,x
+p33,2026-04-20T00:30:00-05:30,touch,Paid Search,,,,linkedin,organic,"Spring, sale"
+p66,2026-01-28T01:30:00Z,touch,Email,,,,Google,google,x
+p36,2026-02-08T02:30:00+02:00,touch,größe,,,,linkedin,google,"Spring, sale"
+p36,2026-04-12T12:00:00Z,won,,p36-1,7818.93,,,,
+p39,2026-03-21T02:30:00-05:30,touch,webinar,,,,news letter,Email,"Spring, sale"
+p37,2026-01-22T00:30:00Z,touch,Email,,,,linkedin,organic,
+p10,2026-03-16T00:30:00+02:00,touch,Paid Search,,,,,Email,
+p76,2026-04-21T12:00:00Z,won,,p76-0,4168.40,,,,
+p30,2026-01-26T01:30:00+02:00,touch,Email,,,,Google,google,"Spring, sale"
+p9,2026-03-27T00:30:00Z,touch,paid-search,,,,linkedin,,
+p96,2026-03-18T01:30:00Z,touch,,,,,news letter,google,"Spring, sale"
+p88,2026-04-06T00:30:00+02:00,touch,paid-search,,,,Google,cpc,"Spring, sale"
+p107,2026-01-16T01:30:00Z,touch,Email,,,,linkedin,Email,
+p68,2026-04-20T02:30:00+02:00,touch,Email,,,,linkedin,google,x
+p49,2026-03-03T00:00:00Z,opportunity,,p49-1,,,,,
+p42,2026-02-20T00:00:00Z,lead,,,,,,,
+p13,2026-02-19T00:30:00+02:00,touch,😀x,,,,Google,google,x
+p105,2026-04-28T12:00:00Z,won,,p105-2,1294.35,,,,
+p73,2026-04-28T12:00:00Z,won,,p73-1,8696.35,,,,
+p69,2026-02-01T00:00:00Z,lead,,,,,,,
+p26,2026-03-20T01:30:00Z,touch,Email,,,,linkedin,organic,
+p21,2026-04-12T02:30:00Z,touch,😀x,,,,news letter,Email,x
+p16,2026-02-04T00:30:00+02:00,touch,webinar,,,,Google,,"Spring, sale"
+p14,2026-02-27T00:00:00Z,lead,,,,,,,
+p106,2026-03-14T00:00:00Z,opportunity,,p106-0,,,,,
+p32,2026-01-15T00:30:00Z,touch,😀x,,,,linkedin,,x
+p54,2026-01-17T02:30:00-05:30,touch,😀x,,,,Google,Email,
+p75,2026-01-20T02:30:00Z,touch,webinar,,,,news letter,google,x
+p36,2026-05-01T00:00:00Z,refund,,p36-1,7818.93,,,,
+p103,2026-03-17T00:00:00Z,opportunity,,p103-0,,,,,
+p59,2026-03-22T02:30:00Z,touch,webinar,,,,Google,organic,
+p39,2026-03-17T00:30:00+02:00,touch,paid-search,,,,linkedin,google,
+p46,2026-01-27T01:30:00Z,touch,Email,,,,Google,organic,"Spring, sale"
+p17,2026-04-12T01:30:00-05:30,touch,😀x,,,,news letter,Email,
+p74,2026-03-18T01:30:00Z,touch,Ａ,,,,Google,google,"Spring, sale"
+p31,2026-04-01T12:00:00Z,won,,p31-2,927.54,,,,
+p64,2026-03-17T02:30:00Z,touch,paid-search,,,,news letter,google,"Spring, sale"
+p85,2026-02-10T00:30:00Z,touch,,,,,linkedin,cpc,"Spring, sale"
+p14,2026-04-07T00:30:00Z,touch,webinar,,,,news letter,Email,x
+p3,2026-04-19T00:30:00+02:00,touch,😀x,,,,,google,
+p53,2026-04-27T00:30:00+02:00,touch,😀x,,,,news letter,google,"Spring, sale"
+p38,2026-05-01T00:00:00Z,refund,,p38-0,4744.01,,,,
+p6,2026-02-04T00:30:00-05:30,touch,Paid Search,,,,,cpc,
+p43,2026-04-17T02:30:00Z,touch,Email,,,,,,"Spring, sale"
+p94,2026-03-21T01:30:00-05:30,touch,paid-search,,,,news letter,,"Spring, sale"
+p115,2026-03-14T00:00:00Z,opportunity,,p115-0,,,,,
+p38,2026-03-01T00:00:00Z,opportunity,,p38-0,,,,,
+p115,2026-04-04T12:00:00Z,won,,p115-0,9592.70,,,,
+p82,2026-04-22T02:30:00+02:00,touch,Paid Search,,,,news letter,,"Spring, sale"
+p59,2026-03-26T01:30:00-05:30,touch,Paid Search,,,,news letter,google,
+p105,2026-02-18T00:00:00Z,lead,,,,,,,
+p31,2026-04-07T12:00:00Z,won,,p31-1,9243.89,,,,
+p35,2026-03-04T02:30:00-05:30,touch,Ａ,,,,news letter,Email,
+p1,2026-03-21T00:00:00Z,opportunity,,p1-0,,,,,
+p84,2026-04-02T02:30:00-05:30,touch,Paid Search,,,,news letter,Email,x
+p65,2026-04-19T01:30:00Z,touch,webinar,,,,,organic,"Spring, sale"
+p87,2026-03-24T01:30:00-05:30,touch,paid-search,,,,linkedin,cpc,
+p103,2026-03-07T00:30:00Z,touch,Ａ,,,,Google,Email,x
+p111,2026-01-27T01:30:00+02:00,touch,Ａ,,,,Google,Email,
+p3,2026-03-15T00:30:00+02:00,touch,größe,,,,linkedin,google,x
+p97,2026-04-05T12:00:00Z,won,,p97-0,7562.86,,,,
+p11,2026-02-17T00:00:00Z,lead,,,,,,,
+p21,2026-04-02T01:30:00+02:00,touch,webinar,,,,,Email,"Spring, sale"
+p3,2026-04-01T02:30:00-05:30,touch,Email,,,,,google,
+p80,2026-02-07T00:00:00Z,lead,,,,,,,
+p70,2026-04-08T12:00:00Z,won,,p70-0,5266.05,,,,
+p89,2026-02-15T00:00:00Z,lead,,,,,,,
+p90,2026-03-26T00:30:00Z,touch,😀x,,,,,Email,x
+p84,2026-02-23T00:00:00Z,lead,,,,,,,
+p57,2026-04-01T12:00:00Z,won,,p57-0,1728.10,,,,
+p2,2026-01-03T01:30:00+02:00,touch,Ａ,,,,,Email,x
+p84,2026-03-14T00:00:00Z,opportunity,,p84-0,,,,,
+p42,2026-04-09T02:30:00-05:30,touch,Paid Search,,,,,,
+p16,2026-03-16T01:30:00Z,touch,,,,,,organic,x
+p85,2026-03-14T00:30:00Z,touch,Email,,,,linkedin,,
+p94,2026-02-12T02:30:00+02:00,touch,paid-search,,,,linkedin,google,x
+p36,2026-03-12T00:30:00-05:30,touch,,,,,news letter,organic,
+p3,2026-03-25T00:30:00+02:00,touch,,,,,,Email,x
+p30,2026-04-24T12:00:00Z,won,,p30-0,4573.98,,,,
+p24,2026-02-19T02:30:00+02:00,touch,Email,,,,,,
+p76,2026-03-23T01:30:00+02:00,touch,Paid Search,,,,linkedin,google,
+p54,2026-04-09T01:30:00-05:30,touch,Paid Search,,,,linkedin,organic,
+p23,2026-02-08T01:30:00Z,touch,😀x,,,,Google,organic,"Spring, sale"
+p18,2026-04-01T12:00:00Z,won,,p18-0,6779.99,,,,
+p73,2026-04-23T12:00:00Z,won,,p73-2,532.32,,,,
+p7,2026-03-07T01:30:00+02:00,touch,paid-search,,,,,,"Spring, sale"
+p89,2026-04-01T12:00:00Z,won,,p89-1,2233.74,,,,
+p52,2026-01-06T01:30:00+02:00,touch,webinar,,,,linkedin,,x
+p53,2026-02-14T01:30:00-05:30,touch,😀x,,,,,cpc,"Spring, sale"
+p22,2026-03-13T02:30:00-05:30,touch,Paid Search,,,,news letter,Email,"Spring, sale"
+p25,2026-01-21T02:30:00Z,touch,paid-search,,,,Google,google,"Spring, sale"
+p98,2026-01-12T02:30:00+02:00,touch,Email,,,,,google,
+p12,2026-03-21T02:30:00Z,touch,Ａ,,,,news letter,organic,"Spring, sale"
+p14,2026-04-23T12:00:00Z,won,,p14-0,8130.10,,,,
+p113,2026-01-18T02:30:00-05:30,touch,größe,,,,Google,,x
+p55,2026-01-27T00:30:00+02:00,touch,😀x,,,,news letter,google,
+p74,2026-03-26T02:30:00Z,touch,webinar,,,,Google,google,"Spring, sale"
+p35,2026-03-09T00:00:00Z,opportunity,,p35-1,,,,,
+p106,2026-01-21T00:30:00Z,touch,webinar,,,,news letter,,
+p29,2026-01-19T02:30:00+02:00,touch,größe,,,,,,
+p113,2026-02-05T01:30:00+02:00,touch,Email,,,,Google,organic,x
+p105,2026-02-07T02:30:00+02:00,touch,Ａ,,,,,organic,
+p44,2026-03-05T00:30:00+02:00,touch,webinar,,,,,organic,
+p61,2026-04-13T12:00:00Z,won,,p61-0,4074.69,,,,
+p100,2026-03-11T00:00:00Z,opportunity,,p100-0,,,,,
+p101,2026-02-19T00:30:00-05:30,touch,webinar,,,,linkedin,google,"Spring, sale"
+p112,2026-04-25T01:30:00+02:00,touch,Email,,,,linkedin,organic,x
+p22,2026-04-12T00:30:00+02:00,touch,webinar,,,,,organic,"Spring, sale"
+p70,2026-03-08T01:30:00-05:30,touch,Paid Search,,,,,cpc,"Spring, sale"
+p112,2026-04-06T02:30:00Z,touch,😀x,,,,linkedin,organic,"Spring, sale"
+p62,2026-02-06T00:30:00-05:30,touch,Paid Search,,,,news letter,,x
+p22,2026-05-01T00:00:00Z,refund,,p22-1,0.01,,,,
+p61,2026-04-05T12:00:00Z,won,,p61-1,4512.87,,,,
+p98,2026-03-26T00:00:00Z,opportunity,,p98-0,,,,,
+p72,2026-04-12T02:30:00+02:00,touch,größe,,,,news letter,,"Spring, sale"
+p95,2026-01-19T00:30:00-05:30,touch,Paid Search,,,,Google,cpc,"Spring, sale"
+p5,2026-03-15T02:30:00+02:00,touch,😀x,,,,,,x
+p96,2026-04-15T12:00:00Z,won,,p96-0,494.30,,,,
+p10,2026-03-16T00:30:00Z,touch,Ａ,,,,,google,"Spring, sale"
+p73,2026-01-16T00:30:00Z,touch,paid-search,,,,,,"Spring, sale"
+p75,2026-03-25T01:30:00Z,touch,größe,,,,Google,Email,
+p27,2026-01-20T00:30:00Z,touch,Paid Search,,,,linkedin,organic,"Spring, sale"
+p82,2026-02-14T01:30:00-05:30,touch,,,,,Google,organic,"Spring, sale"
+p92,2026-02-01T00:00:00Z,lead,,,,,,,
+p114,2026-01-02T00:30:00Z,touch,Paid Search,,,,Google,,
+p2,2026-03-18T02:30:00-05:30,touch,paid-search,,,,linkedin,organic,x
+p25,2026-01-05T02:30:00+02:00,touch,Paid Search,,,,news letter,,
+p89,2026-04-23T00:30:00-05:30,touch,paid-search,,,,linkedin,Email,
+p1,2026-02-07T00:00:00Z,lead,,,,,,,
+p70,2026-04-10T02:30:00-05:30,touch,😀x,,,,news letter,google,x
+p79,2026-02-19T01:30:00Z,touch,😀x,,,,linkedin,,x
+p78,2026-04-02T12:00:00Z,won,,p78-1,1572.33,,,,
+p9,2026-03-26T02:30:00Z,touch,webinar,,,,,,
+p110,2026-03-22T00:00:00Z,opportunity,,p110-1,,,,,
+p96,2026-03-04T00:00:00Z,opportunity,,p96-0,,,,,
+p60,2026-04-03T12:00:00Z,won,,p60-0,7116.23,,,,
+p90,2026-02-04T00:00:00Z,lead,,,,,,,
+p37,2026-03-22T02:30:00-05:30,touch,Paid Search,,,,Google,Email,x
+p63,2026-05-01T00:00:00Z,refund,,p63-0,1168.31,,,,
+p10,2026-04-05T00:30:00Z,touch,Ａ,,,,news letter,,
+p71,2026-04-07T12:00:00Z,won,,p71-0,6719.35,,,,
+p57,2026-04-15T12:00:00Z,won,,p57-2,3483.26,,,,
+p117,2026-02-01T00:30:00Z,touch,paid-search,,,,linkedin,Email,
+p16,2026-01-12T02:30:00Z,touch,Email,,,,,Email,x
+p110,2026-04-25T12:00:00Z,won,,p110-0,4868.37,,,,
+p66,2026-03-10T01:30:00Z,touch,😀x,,,,news letter,,"Spring, sale"
+p103,2026-04-14T12:00:00Z,won,,p103-0,6803.46,,,,
+p32,2026-01-06T02:30:00Z,touch,😀x,,,,linkedin,google,"Spring, sale"
+p110,2026-01-26T01:30:00+02:00,touch,Email,,,,Google,,x
+p35,2026-03-27T00:30:00-05:30,touch,paid-search,,,,news letter,organic,
+p77,2026-04-17T01:30:00Z,touch,größe,,,,,,x
+p76,2026-04-26T00:30:00Z,touch,,,,,,,
+p104,2026-04-09T12:00:00Z,won,,p104-0,7821.85,,,,
+p102,2026-04-08T02:30:00+02:00,touch,😀x,,,,linkedin,cpc,
+p91,2026-02-20T00:30:00Z,touch,webinar,,,,news letter,cpc,x
+p49,2026-04-25T12:00:00Z,won,,p49-0,3335.36,,,,
+p75,2026-03-12T01:30:00Z,touch,😀x,,,,news letter,google,x
+p14,2026-03-21T02:30:00+02:00,touch,,,,,,,x
+p89,2026-03-16T00:30:00+02:00,touch,,,,,Google,,
+p45,2026-04-25T01:30:00Z,touch,Email,,,,news letter,cpc,"Spring, sale"
+p46,2026-02-25T00:00:00Z,lead,,,,,,,
+p26,2026-03-04T00:30:00Z,touch,Paid Search,,,,linkedin,,
+p90,2026-03-20T02:30:00Z,touch,,,,,,,"Spring, sale"
+p90,2026-03-07T02:30:00-05:30,touch,,,,,Google,Email,
+p54,2026-03-17T02:30:00Z,touch,größe,,,,linkedin,,"Spring, sale"
+p8,2026-03-23T00:00:00Z,opportunity,,p8-0,,,,,
+p20,2026-01-15T00:30:00+02:00,touch,paid-search,,,,linkedin,,x
+p66,2026-04-03T00:30:00-05:30,touch,Paid Search,,,,Google,cpc,
+p110,2026-02-16T00:00:00Z,lead,,,,,,,
+p80,2026-03-24T01:30:00Z,touch,Ａ,,,,news letter,google,x
+p106,2026-04-21T12:00:00Z,won,,p106-1,7410.35,,,,
+p63,2026-03-28T00:00:00Z,opportunity,,p63-0,,,,,
+p101,2026-04-09T00:30:00+02:00,touch,Paid Search,,,,Google,Email,
+p100,2026-04-04T00:30:00Z,touch,😀x,,,,linkedin,google,"Spring, sale"
+p14,2026-03-03T00:00:00Z,opportunity,,p14-1,,,,,
+p5,2026-01-26T00:30:00-05:30,touch,webinar,,,,linkedin,cpc,x
+p57,2026-01-20T01:30:00+02:00,touch,webinar,,,,news letter,Email,
+p89,2026-04-15T01:30:00Z,touch,😀x,,,,,google,
+p80,2026-04-05T12:00:00Z,won,,p80-0,7946.82,,,,
+p35,2026-03-14T02:30:00+02:00,touch,Paid Search,,,,news letter,cpc,"Spring, sale"
+p114,2026-03-16T00:00:00Z,opportunity,,p114-2,,,,,
+p32,2026-04-16T12:00:00Z,won,,p32-0,1813.22,,,,
+p32,2026-03-08T00:00:00Z,opportunity,,p32-0,,,,,
+p109,2026-04-12T12:00:00Z,won,,p109-0,6448.92,,,,
+p27,2026-01-26T00:30:00+02:00,touch,größe,,,,Google,cpc,x
+p20,2026-04-13T00:30:00Z,touch,paid-search,,,,Google,organic,x
+p47,2026-02-15T00:00:00Z,lead,,,,,,,
+p25,2026-04-08T00:30:00Z,touch,paid-search,,,,news letter,organic,x
+p70,2026-03-03T00:30:00-05:30,touch,Email,,,,news letter,Email,
+p11,2026-01-04T00:30:00Z,touch,,,,,news letter,Email,"Spring, sale"
+p87,2026-03-17T02:30:00+02:00,touch,paid-search,,,,linkedin,Email,
+p13,2026-02-18T01:30:00-05:30,touch,Paid Search,,,,linkedin,Email,
+p21,2026-03-27T00:30:00Z,touch,webinar,,,,linkedin,cpc,"Spring, sale"
+p69,2026-05-01T00:00:00Z,refund,,p69-0,0.01,,,,
+p67,2026-02-01T00:00:00Z,lead,,,,,,,
+p72,2026-03-19T00:30:00-05:30,touch,,,,,Google,cpc,"Spring, sale"
+p96,2026-04-05T02:30:00-05:30,touch,paid-search,,,,,cpc,x
+p10,2026-02-27T02:30:00Z,touch,Paid Search,,,,,cpc,
+p41,2026-04-09T02:30:00+02:00,touch,größe,,,,linkedin,cpc,"Spring, sale"
+p105,2026-02-24T01:30:00+02:00,touch,größe,,,,,cpc,x
+p89,2026-03-20T00:00:00Z,opportunity,,p89-0,,,,,
+p100,2026-04-10T12:00:00Z,won,,p100-2,8786.45,,,,
+p45,2026-04-09T01:30:00+02:00,touch,webinar,,,,linkedin,cpc,x
+p31,2026-03-17T00:00:00Z,opportunity,,p31-2,,,,,
+p37,2026-04-18T02:30:00-05:30,touch,Ａ,,,,news letter,cpc,x
+p12,2026-03-04T02:30:00+02:00,touch,paid-search,,,,,,x
+p65,2026-03-02T01:30:00+02:00,touch,größe,,,,linkedin,cpc,"Spring, sale"
+p113,2026-02-18T00:00:00Z,lead,,,,,,,
+p86,2026-03-01T00:00:00Z,opportunity,,p86-0,,,,,
+p32,2026-03-13T01:30:00Z,touch,,,,,linkedin,cpc,
+p119,2026-01-10T01:30:00-05:30,touch,Paid Search,,,,linkedin,organic,x
+p47,2026-01-22T01:30:00+02:00,touch,webinar,,,,Google,Email,
+p0,2026-02-28T00:30:00-05:30,touch,Email,,,,linkedin,,"Spring, sale"
+p39,2026-03-26T02:30:00Z,touch,Ａ,,,,news letter,google,
+p1,2026-04-05T02:30:00+02:00,touch,Email,,,,news letter,,
+p12,2026-03-05T00:00:00Z,opportunity,,p12-0,,,,,
+p44,2026-04-09T01:30:00Z,touch,😀x,,,,Google,google,x
+p12,2026-03-22T00:30:00-05:30,touch,Paid Search,,,,,,x
+p2,2026-03-05T01:30:00+02:00,touch,Ａ,,,,,cpc,"Spring, sale"
+p58,2026-01-11T00:30:00-05:30,touch,😀x,,,,,google,"Spring, sale"
+p74,2026-02-22T01:30:00Z,touch,größe,,,,,google,x
+p56,2026-04-06T12:00:00Z,won,,p56-1,7763.57,,,,
+p99,2026-04-18T12:00:00Z,won,,p99-0,3920.86,,,,
+p50,2026-03-08T00:00:00Z,opportunity,,p50-1,,,,,
+p109,2026-03-26T00:00:00Z,opportunity,,p109-1,,,,,
+p78,2026-03-02T00:00:00Z,opportunity,,p78-1,,,,,
+p50,2026-04-07T12:00:00Z,won,,p50-2,1244.52,,,,
+p49,2026-04-05T02:30:00-05:30,touch,,,,,news letter,google,x
+p13,2026-02-09T00:00:00Z,lead,,,,,,,
+p15,2026-04-01T12:00:00Z,won,,p15-0,5140.90,,,,
+p27,2026-05-01T00:00:00Z,refund,,p27-0,0.01,,,,
+p107,2026-03-01T00:00:00Z,opportunity,,p107-2,,,,,
+p84,2026-05-01T00:00:00Z,refund,,p84-1,4770.81,,,,
+p85,2026-01-22T01:30:00+02:00,touch,paid-search,,,,linkedin,cpc,
+p31,2026-03-11T00:00:00Z,opportunity,,p31-1,,,,,
+p2,2026-04-19T02:30:00Z,touch,Email,,,,,,"Spring, sale"
+p7,2026-04-20T12:00:00Z,won,,p7-2,6676.03,,,,
+p95,2026-04-10T12:00:00Z,won,,p95-0,6070.51,,,,
+p74,2026-03-09T01:30:00-05:30,touch,Ａ,,,,linkedin,google,
+p76,2026-01-27T02:30:00Z,touch,Paid Search,,,,,,
+p77,2026-01-20T02:30:00+02:00,touch,webinar,,,,linkedin,organic,"Spring, sale"
+p115,2026-01-07T00:30:00+02:00,touch,,,,,linkedin,google,x
+p117,2026-04-07T12:00:00Z,won,,p117-0,8914.44,,,,
+p90,2026-01-08T01:30:00Z,touch,paid-search,,,,linkedin,google,
+p107,2026-04-01T12:00:00Z,won,,p107-1,7639.95,,,,
+p60,2026-05-01T00:00:00Z,refund,,p60-0,7116.23,,,,
+p65,2026-02-12T00:00:00Z,lead,,,,,,,
+p28,2026-04-05T01:30:00+02:00,touch,Paid Search,,,,news letter,organic,"Spring, sale"
+p40,2026-02-13T00:00:00Z,lead,,,,,,,
+p15,2026-01-26T00:30:00Z,touch,größe,,,,news letter,google,"Spring, sale"
+p3,2026-03-08T02:30:00+02:00,touch,😀x,,,,linkedin,organic,
+p90,2026-03-01T01:30:00-05:30,touch,Ａ,,,,linkedin,cpc,x
+p103,2026-03-08T00:00:00Z,opportunity,,p103-1,,,,,
+p84,2026-03-05T01:30:00-05:30,touch,webinar,,,,news letter,cpc,x
+p5,2026-04-02T02:30:00+02:00,touch,webinar,,,,news letter,organic,
+p31,2026-04-11T12:00:00Z,won,,p31-0,9378.55,,,,
+p76,2026-03-28T02:30:00-05:30,touch,paid-search,,,,Google,Email,x
+p39,2026-04-01T00:30:00-05:30,touch,webinar,,,,Google,organic,"Spring, sale"
+p81,2026-04-12T12:00:00Z,won,,p81-0,1310.61,,,,
+p15,2026-03-27T00:00:00Z,opportunity,,p15-0,,,,,
+p85,2026-01-28T02:30:00Z,touch,😀x,,,,news letter,,x
+p13,2026-03-19T00:30:00Z,touch,paid-search,,,,Google,,x
+p37,2026-02-02T00:00:00Z,lead,,,,,,,
+p107,2026-02-05T00:00:00Z,lead,,,,,,,
+p69,2026-04-17T12:00:00Z,won,,p69-0,5762.14,,,,
+p101,2026-01-28T02:30:00-05:30,touch,größe,,,,linkedin,Email,"Spring, sale"
+p92,2026-04-21T12:00:00Z,won,,p92-0,8707.36,,,,
+p55,2026-02-18T01:30:00Z,touch,😀x,,,,linkedin,cpc,
+p86,2026-02-28T00:00:00Z,lead,,,,,,,
+p105,2026-03-15T00:00:00Z,opportunity,,p105-0,,,,,
+p100,2026-04-09T12:00:00Z,won,,p100-1,7942.22,,,,
+p100,2026-05-01T00:00:00Z,refund,,p100-0,4480.61,,,,
+p86,2026-02-06T02:30:00Z,touch,paid-search,,,,Google,Email,x
+p71,2026-04-09T12:00:00Z,won,,p71-1,3800.09,,,,
+p73,2026-04-24T12:00:00Z,won,,p73-0,3934.25,,,,
+p84,2026-03-22T00:30:00Z,touch,Paid Search,,,,,organic,
+p53,2026-04-22T12:00:00Z,won,,p53-0,2719.11,,,,
+p19,2026-04-17T00:30:00-05:30,touch,webinar,,,,linkedin,organic,"Spring, sale"
+p74,2026-02-01T00:00:00Z,lead,,,,,,,
+p12,2026-04-02T12:00:00Z,won,,p12-0,4020.02,,,,
+p24,2026-01-11T00:30:00+02:00,touch,😀x,,,,,cpc,x
+p114,2026-05-01T00:00:00Z,refund,,p114-1,0.01,,,,
+p92,2026-01-28T00:30:00Z,touch,Email,,,,news letter,organic,
+p65,2026-04-10T00:30:00-05:30,touch,größe,,,,news letter,organic,
+p7,2026-04-11T00:30:00Z,touch,Paid Search,,,,news letter,google,
+p60,2026-04-07T02:30:00-05:30,touch,,,,,news letter,google,"Spring, sale"
+p29,2026-04-08T02:30:00+02:00,touch,,,,,Google,organic,
+p86,2026-03-20T02:30:00Z,touch,webinar,,,,Google,organic,"Spring, sale"
+p29,2026-03-07T01:30:00Z,touch,größe,,,,,Email,
+p63,2026-02-03T00:00:00Z,lead,,,,,,,
+p71,2026-04-09T01:30:00+02:00,touch,webinar,,,,linkedin,cpc,"Spring, sale"
+p63,2026-04-26T01:30:00-05:30,touch,😀x,,,,,Email,
+p56,2026-04-28T12:00:00Z,won,,p56-0,4832.94,,,,
+p46,2026-04-22T00:30:00+02:00,touch,paid-search,,,,news letter,organic,x
+p24,2026-01-17T01:30:00+02:00,touch,Ａ,,,,Google,,x
+p103,2026-04-08T01:30:00Z,touch,Ａ,,,,news letter,google,
+p107,2026-04-21T12:00:00Z,won,,p107-0,8096.83,,,,
+p76,2026-04-08T12:00:00Z,won,,p76-1,4593.29,,,,
+p100,2026-04-25T02:30:00+02:00,touch,,,,,Google,organic,"Spring, sale"
+p85,2026-03-03T00:30:00Z,touch,Ａ,,,,Google,cpc,"Spring, sale"
+p96,2026-03-14T00:30:00Z,touch,Paid Search,,,,news letter,organic,"Spring, sale"
+p58,2026-04-02T02:30:00+02:00,touch,Paid Search,,,,news letter,cpc,"Spring, sale"
+p14,2026-02-24T02:30:00-05:30,touch,paid-search,,,,Google,,
+p106,2026-04-17T01:30:00Z,touch,webinar,,,,news letter,google,x
+p30,2026-03-05T01:30:00+02:00,touch,😀x,,,,linkedin,,
+p25,2026-04-09T01:30:00+02:00,touch,Email,,,,,,x
+p113,2026-04-12T12:00:00Z,won,,p113-0,8555.65,,,,
+p111,2026-04-22T01:30:00+02:00,touch,,,,,linkedin,cpc,"Spring, sale"
+p119,2026-03-08T01:30:00-05:30,touch,Paid Search,,,,Google,Email,"Spring, sale"
+p55,2026-01-05T00:30:00Z,touch,webinar,,,,Google,,x
+p19,2026-01-02T02:30:00Z,touch,Email,,,,linkedin,,x
+p90,2026-04-18T00:30:00+02:00,touch,Email,,,,news letter,cpc,"Spring, sale"
+p92,2026-02-26T02:30:00+02:00,touch,😀x,,,,news letter,cpc,
+p14,2026-03-11T01:30:00+02:00,touch,Paid Search,,,,Google,,x
+p44,2026-02-15T02:30:00Z,touch,größe,,,,,organic,"Spring, sale"
+p59,2026-02-08T00:00:00Z,lead,,,,,,,
+p77,2026-02-09T01:30:00+02:00,touch,Ａ,,,,Google,,
+p101,2026-01-24T01:30:00+02:00,touch,Ａ,,,,news letter,google,"Spring, sale"
+p41,2026-03-20T00:30:00Z,touch,webinar,,,,news letter,,x
+p5,2026-03-08T02:30:00Z,touch,,,,,,,x
+p115,2026-02-24T00:00:00Z,lead,,,,,,,
+p35,2026-05-01T00:00:00Z,refund,,p35-1,7173.91,,,,
+p101,2026-01-10T00:30:00-05:30,touch,,,,,,organic,x
+p8,2026-04-05T12:00:00Z,won,,p8-2,8421.50,,,,
+p108,2026-02-01T00:00:00Z,lead,,,,,,,
+p89,2026-03-16T00:00:00Z,opportunity,,p89-1,,,,,
+p100,2026-03-21T02:30:00-05:30,touch,Ａ,,,,Google,google,
+p15,2026-01-18T01:30:00+02:00,touch,Ａ,,,,news letter,,
+p54,2026-01-20T01:30:00+02:00,touch,😀x,,,,news letter,cpc,"Spring, sale"
+p5,2026-05-01T00:00:00Z,refund,,p5-0,0.01,,,,
+p79,2026-01-09T00:30:00Z,touch,,,,,news letter,Email,"Spring, sale"
+p113,2026-02-02T00:30:00+02:00,touch,😀x,,,,,,
+p96,2026-03-10T02:30:00Z,touch,😀x,,,,,Email,"Spring, sale"
+p91,2026-02-17T00:00:00Z,lead,,,,,,,
+p51,2026-03-16T01:30:00-05:30,touch,größe,,,,,cpc,
+p33,2026-01-03T01:30:00-05:30,touch,Ａ,,,,news letter,organic,"Spring, sale"
+p23,2026-03-25T00:00:00Z,opportunity,,p23-0,,,,,
+p24,2026-02-02T00:00:00Z,lead,,,,,,,
+p7,2026-05-01T00:00:00Z,refund,,p7-0,0.01,,,,
+p57,2026-03-23T00:00:00Z,opportunity,,p57-2,,,,,
+p110,2026-01-13T01:30:00Z,touch,Ａ,,,,Google,Email,
+p98,2026-03-20T00:30:00+02:00,touch,größe,,,,Google,Email,
+p39,2026-02-15T01:30:00-05:30,touch,,,,,Google,google,
+p110,2026-05-01T00:00:00Z,refund,,p110-2,4472.63,,,,
+p89,2026-04-15T00:30:00-05:30,touch,paid-search,,,,linkedin,,x
+p80,2026-01-10T00:30:00Z,touch,größe,,,,,organic,"Spring, sale"
+p92,2026-05-01T00:00:00Z,refund,,p92-0,0.01,,,,
+p18,2026-01-25T01:30:00-05:30,touch,paid-search,,,,Google,Email,x
+p3,2026-02-10T02:30:00+02:00,touch,,,,,news letter,organic,"Spring, sale"
+p11,2026-04-12T12:00:00Z,won,,p11-0,1016.12,,,,
+p106,2026-05-01T00:00:00Z,refund,,p106-0,0.01,,,,
+p103,2026-02-08T01:30:00-05:30,touch,😀x,,,,linkedin,cpc,
+p38,2026-04-12T12:00:00Z,won,,p38-0,4744.01,,,,
+p8,2026-04-14T12:00:00Z,won,,p8-0,3302.47,,,,
+p42,2026-04-13T01:30:00-05:30,touch,😀x,,,,news letter,google,x
+p32,2026-03-20T02:30:00-05:30,touch,größe,,,,linkedin,google,"Spring, sale"
+p101,2026-01-25T00:30:00+02:00,touch,größe,,,,linkedin,Email,"Spring, sale"
+p5,2026-04-18T02:30:00-05:30,touch,Email,,,,news letter,cpc,
+p117,2026-03-19T00:00:00Z,opportunity,,p117-1,,,,,
+p40,2026-02-24T00:30:00+02:00,touch,Paid Search,,,,linkedin,Email,x
+p77,2026-04-15T00:30:00-05:30,touch,größe,,,,news letter,,
+p81,2026-04-05T00:30:00Z,touch,,,,,linkedin,organic,x
+p27,2026-03-20T00:00:00Z,opportunity,,p27-0,,,,,
+p36,2026-04-24T01:30:00+02:00,touch,😀x,,,,linkedin,organic,x
+p103,2026-03-07T02:30:00Z,touch,Ａ,,,,,cpc,
+p81,2026-01-04T01:30:00-05:30,touch,Paid Search,,,,,cpc,
+p43,2026-04-05T01:30:00Z,touch,😀x,,,,linkedin,google,
+p69,2026-03-25T00:00:00Z,opportunity,,p69-0,,,,,
+p59,2026-02-17T00:30:00+02:00,touch,😀x,,,,Google,google,"Spring, sale"
+p53,2026-03-07T01:30:00Z,touch,Ａ,,,,linkedin,Email,x
+p113,2026-02-02T01:30:00-05:30,touch,Email,,,,linkedin,Email,
+p116,2026-04-16T12:00:00Z,won,,p116-0,6206.75,,,,
+p2,2026-01-13T00:30:00-05:30,touch,größe,,,,Google,,x
+p21,2026-04-14T12:00:00Z,won,,p21-0,1499.01,,,,
+p10,2026-03-22T00:30:00-05:30,touch,,,,,,google,"Spring, sale"
+p62,2026-03-19T00:30:00+02:00,touch,Ａ,,,,Google,cpc,
+p2,2026-04-10T00:30:00-05:30,touch,Paid Search,,,,Google,cpc,"Spring, sale"
+p70,2026-05-01T00:00:00Z,refund,,p70-0,0.01,,,,
+p20,2026-04-25T01:30:00Z,touch,Ａ,,,,,,"Spring, sale"
+p45,2026-03-23T01:30:00+02:00,touch,Email,,,,news letter,,x
+p59,2026-01-23T01:30:00-05:30,touch,größe,,,,news letter,google,x
+p0,2026-04-21T01:30:00-05:30,touch,Email,,,,linkedin,google,
+p71,2026-02-22T02:30:00+02:00,touch,Ａ,,,,linkedin,google,x
+p113,2026-01-11T02:30:00Z,touch,😀x,,,,,organic,
+p76,2026-03-16T00:00:00Z,opportunity,,p76-1,,,,,
+p50,2026-03-22T00:00:00Z,opportunity,,p50-2,,,,,
+p52,2026-04-13T00:30:00Z,touch,paid-search,,,,news letter,,x
+p53,2026-03-23T00:00:00Z,opportunity,,p53-0,,,,,
+p77,2026-02-08T00:00:00Z,lead,,,,,,,
+p56,2026-01-25T01:30:00Z,touch,Paid Search,,,,Google,google,
+p34,2026-02-28T00:00:00Z,lead,,,,,,,
+p10,2026-04-09T02:30:00+02:00,touch,😀x,,,,news letter,Email,x
+p102,2026-01-07T02:30:00-05:30,touch,Email,,,,news letter,organic,"Spring, sale"
+p115,2026-04-24T12:00:00Z,won,,p115-1,9192.36,,,,
+p55,2026-03-09T00:30:00-05:30,touch,größe,,,,Google,google,
+p114,2026-04-12T12:00:00Z,won,,p114-0,8440.56,,,,
+p115,2026-04-05T02:30:00Z,touch,paid-search,,,,,,
+p82,2026-03-06T00:30:00-05:30,touch,größe,,,,,Email,"Spring, sale"
+p1,2026-01-27T01:30:00+02:00,touch,😀x,,,,Google,google,"Spring, sale"
+p90,2026-04-19T00:30:00+02:00,touch,Paid Search,,,,,,x
+p10,2026-04-17T00:30:00Z,touch,Paid Search,,,,news letter,organic,"Spring, sale"
+p89,2026-02-14T01:30:00Z,touch,Ａ,,,,Google,organic,"Spring, sale"
+p113,2026-02-14T02:30:00+02:00,touch,😀x,,,,,google,
+p42,2026-01-27T02:30:00Z,touch,paid-search,,,,linkedin,cpc,"Spring, sale"
+p101,2026-02-10T00:00:00Z,lead,,,,,,,
+p78,2026-04-10T12:00:00Z,won,,p78-0,1771.28,,,,
+p54,2026-04-13T12:00:00Z,won,,p54-0,6669.56,,,,
+p88,2026-03-25T02:30:00-05:30,touch,,,,,,cpc,x
+p56,2026-03-13T00:00:00Z,opportunity,,p56-0,,,,,
+p14,2026-04-28T12:00:00Z,won,,p14-1,8458.65,,,,
+p57,2026-03-27T00:00:00Z,opportunity,,p57-1,,,,,
+p89,2026-01-11T00:30:00+02:00,touch,Ａ,,,,Google,organic,x
+p117,2026-04-12T12:00:00Z,won,,p117-1,4111.27,,,,
+p87,2026-04-23T02:30:00+02:00,touch,Ａ,,,,,Email,"Spring, sale"
+p12,2026-04-04T01:30:00Z,touch,Paid Search,,,,linkedin,Email,x
+p2,2026-04-22T12:00:00Z,won,,p2-0,6751.66,,,,
+p114,2026-03-13T02:30:00+02:00,touch,paid-search,,,,news letter,google,x
+p18,2026-03-03T00:00:00Z,opportunity,,p18-2,,,,,
+p111,2026-01-03T02:30:00+02:00,touch,😀x,,,,,organic,"Spring, sale"
+p95,2026-03-28T00:00:00Z,opportunity,,p95-0,,,,,
+p40,2026-01-13T01:30:00-05:30,touch,paid-search,,,,linkedin,organic,
+p88,2026-02-12T00:00:00Z,lead,,,,,,,
+p35,2026-04-03T12:00:00Z,won,,p35-0,5405.68,,,,
+p94,2026-03-27T02:30:00Z,touch,😀x,,,,,,
+p85,2026-04-21T02:30:00Z,touch,Email,,,,linkedin,cpc,"Spring, sale"
+p11,2026-01-07T01:30:00-05:30,touch,Ａ,,,,news letter,,x
+p24,2026-02-21T01:30:00+02:00,touch,größe,,,,,Email,"Spring, sale"
+p11,2026-03-04T02:30:00+02:00,touch,😀x,,,,linkedin,,
+p105,2026-02-03T02:30:00+02:00,touch,Paid Search,,,,linkedin,cpc,
+p8,2026-03-09T00:00:00Z,opportunity,,p8-1,,,,,
+p85,2026-02-23T00:30:00-05:30,touch,paid-search,,,,linkedin,google,
+p42,2026-01-21T02:30:00+02:00,touch,paid-search,,,,linkedin,Email,x
+p30,2026-03-21T00:00:00Z,opportunity,,p30-0,,,,,
+p13,2026-04-15T01:30:00-05:30,touch,größe,,,,,Email,
+p50,2026-05-01T00:00:00Z,refund,,p50-0,1394.08,,,,
+p75,2026-01-04T01:30:00Z,touch,Ａ,,,,Google,cpc,"Spring, sale"
+p22,2026-04-01T12:00:00Z,won,,p22-1,1737.79,,,,
+p76,2026-03-21T00:00:00Z,opportunity,,p76-0,,,,,
+p91,2026-02-14T01:30:00-05:30,touch,paid-search,,,,linkedin,google,"Spring, sale"
+p31,2026-03-03T02:30:00Z,touch,Ａ,,,,news letter,cpc,"Spring, sale"
+p99,2026-03-09T00:00:00Z,opportunity,,p99-0,,,,,
+p21,2026-03-10T00:00:00Z,opportunity,,p21-0,,,,,
+p41,2026-02-27T00:00:00Z,lead,,,,,,,
+p82,2026-04-19T12:00:00Z,won,,p82-0,4409.23,,,,
+p87,2026-01-06T01:30:00Z,touch,Ａ,,,,linkedin,cpc,
+p85,2026-01-16T02:30:00Z,touch,webinar,,,,linkedin,,x
+p8,2026-03-14T00:00:00Z,opportunity,,p8-2,,,,,
+p62,2026-01-21T01:30:00-05:30,touch,Ａ,,,,,cpc,"Spring, sale"
+p76,2026-04-27T02:30:00Z,touch,Paid Search,,,,Google,organic,
+p79,2026-01-06T01:30:00Z,touch,Paid Search,,,,news letter,cpc,x
+p68,2026-04-06T12:00:00Z,won,,p68-0,4851.25,,,,
+p33,2026-03-20T00:00:00Z,opportunity,,p33-0,,,,,
+p106,2026-04-28T01:30:00Z,touch,größe,,,,,Email,
+p32,2026-01-11T00:30:00+02:00,touch,😀x,,,,,Email,
+p94,2026-01-09T02:30:00+02:00,touch,Ａ,,,,Google,cpc,"Spring, sale"
+p81,2026-03-16T00:00:00Z,opportunity,,p81-0,,,,,
+p26,2026-02-03T01:30:00+02:00,touch,Ａ,,,,linkedin,organic,x
+p6,2026-02-09T00:00:00Z,lead,,,,,,,
+p64,2026-02-03T01:30:00Z,touch,,,,,linkedin,organic,"Spring, sale"
+p48,2026-04-24T01:30:00-05:30,touch,größe,,,,linkedin,google,"Spring, sale"
+p75,2026-04-19T12:00:00Z,won,,p75-1,5012.60,,,,
+p107,2026-05-01T00:00:00Z,refund,,p107-1,7639.95,,,,
+p111,2026-01-19T00:30:00+02:00,touch,paid-search,,,,,organic,x
+p3,2026-04-10T02:30:00-05:30,touch,größe,,,,,organic,x
+p56,2026-03-03T02:30:00-05:30,touch,Paid Search,,,,,google,
+p116,2026-03-09T00:00:00Z,opportunity,,p116-1,,,,,
+p102,2026-04-22T02:30:00Z,touch,größe,,,,news letter,organic,x
+p74,2026-03-11T01:30:00-05:30,touch,😀x,,,,Google,cpc,"Spring, sale"
+p9,2026-04-02T00:30:00-05:30,touch,paid-search,,,,linkedin,,
+p87,2026-01-17T02:30:00Z,touch,webinar,,,,Google,Email,x
+p75,2026-04-16T01:30:00-05:30,touch,,,,,news letter,Email,x
+p119,2026-01-10T01:30:00+02:00,touch,,,,,news letter,Email,
+p23,2026-04-28T12:00:00Z,won,,p23-0,4901.95,,,,
+p102,2026-02-19T00:30:00+02:00,touch,Ａ,,,,news letter,Email,x
+p36,2026-01-07T01:30:00Z,touch,webinar,,,,linkedin,cpc,x
+p14,2026-03-22T00:30:00Z,touch,Ａ,,,,news letter,cpc,
+p105,2026-05-01T00:00:00Z,refund,,p105-2,0.01,,,,
+p57,2026-03-16T00:00:00Z,opportunity,,p57-0,,,,,
+p22,2026-04-17T01:30:00-05:30,touch,größe,,,,,,
+p103,2026-03-10T00:30:00Z,touch,größe,,,,Google,cpc,"Spring, sale"
+p115,2026-02-05T02:30:00+02:00,touch,,,,,news letter,,x
+p3,2026-01-19T00:30:00-05:30,touch,Paid Search,,,,news letter,organic,x
+p99,2026-02-13T00:00:00Z,lead,,,,,,,
+p20,2026-02-07T00:00:00Z,lead,,,,,,,
+p72,2026-04-04T01:30:00Z,touch,😀x,,,,,google,
+p115,2026-01-20T01:30:00-05:30,touch,Paid Search,,,,Google,organic,x
+p53,2026-02-08T01:30:00+02:00,touch,Email,,,,,organic,x
+p117,2026-02-26T02:30:00-05:30,touch,,,,,,google,
+p72,2026-03-13T00:30:00+02:00,touch,Ａ,,,,news letter,google,
+p65,2026-04-03T12:00:00Z,won,,p65-1,4452.28,,,,
+p66,2026-03-20T00:00:00Z,opportunity,,p66-0,,,,,
+p101,2026-02-04T01:30:00+02:00,touch,Email,,,,news letter,,
+p6,2026-01-16T00:30:00-05:30,touch,😀x,,,,,Email,x
+p86,2026-04-13T01:30:00-05:30,touch,Ａ,,,,Google,,"Spring, sale"
+p78,2026-03-06T00:00:00Z,opportunity,,p78-0,,,,,
+p119,2026-03-19T00:30:00-05:30,touch,größe,,,,,organic,
+p46,2026-02-04T01:30:00-05:30,touch,Ａ,,,,Google,google,x
+p27,2026-04-17T01:30:00-05:30,touch,größe,,,,linkedin,Email,"Spring, sale"
+p105,2026-03-11T00:00:00Z,opportunity,,p105-1,,,,,
+p26,2026-01-24T01:30:00+02:00,touch,Ａ,,,,,cpc,x
+p2,2026-02-02T02:30:00+02:00,touch,paid-search,,,,,google,
+p11,2026-01-28T01:30:00+02:00,touch,Email,,,,Google,google,x
+p76,2026-05-01T00:00:00Z,refund,,p76-0,0.01,,,,
+p24,2026-02-10T02:30:00Z,touch,Paid Search,,,,,,
+p109,2026-03-08T01:30:00-05:30,touch,Email,,,,,Email,
+p46,2026-01-22T02:30:00Z,touch,,,,,linkedin,Email,
+p79,2026-02-06T00:00:00Z,lead,,,,,,,
+p109,2026-02-28T00:30:00-05:30,touch,webinar,,,,Google,organic,"Spring, sale"
+p25,2026-02-05T01:30:00Z,touch,Paid Search,,,,linkedin,Email,x
+p35,2026-02-04T02:30:00Z,touch,paid-search,,,,linkedin,Email,x
+p105,2026-03-17T00:30:00-05:30,touch,Email,,,,,cpc,
+p1,2026-04-28T12:00:00Z,won,,p1-0,7046.86,,,,
+p113,2026-01-23T00:30:00-05:30,touch,,,,,,Email,"Spring, sale"
+p33,2026-04-16T12:00:00Z,won,,p33-0,3627.60,,,,
+p40,2026-03-10T01:30:00+02:00,touch,,,,,Google,cpc,"Spring, sale"
+p52,2026-01-12T01:30:00Z,touch,Email,,,,Google,google,
+p77,2026-02-06T01:30:00Z,touch,Paid Search,,,,Google,Email,"Spring, sale"
+p23,2026-01-15T02:30:00+02:00,touch,webinar,,,,Google,organic,"Spring, sale"
+p17,2026-03-26T00:30:00+02:00,touch,webinar,,,,,google,"Spring, sale"
+p84,2026-01-14T00:30:00-05:30,touch,,,,,linkedin,google,
+p89,2026-02-12T01:30:00Z,touch,Paid Search,,,,Google,google,"Spring, sale"
+p35,2026-04-06T01:30:00-05:30,touch,Ａ,,,,linkedin,organic,"Spring, sale"
+p110,2026-03-07T00:00:00Z,opportunity,,p110-0,,,,,
+p87,2026-02-27T00:00:00Z,lead,,,,,,,
+p80,2026-02-08T00:30:00+02:00,touch,größe,,,,linkedin,,"Spring, sale"
+p7,2026-04-19T12:00:00Z,won,,p7-0,7581.61,,,,
+p100,2026-04-21T00:30:00-05:30,touch,Paid Search,,,,news letter,cpc,
+p110,2026-03-09T00:00:00Z,opportunity,,p110-2,,,,,
+p40,2026-04-20T00:30:00Z,touch,Ａ,,,,Google,cpc,
+p49,2026-04-06T12:00:00Z,won,,p49-1,1800.49,,,,
+p66,2026-04-14T12:00:00Z,won,,p66-0,2524.18,,,,
+p102,2026-03-25T02:30:00Z,touch,,,,,,,
+p85,2026-04-26T12:00:00Z,won,,p85-0,2479.51,,,,
+p34,2026-04-05T12:00:00Z,won,,p34-0,5010.08,,,,
+p84,2026-04-23T12:00:00Z,won,,p84-0,4830.41,,,,
+p49,2026-04-05T00:30:00-05:30,touch,Ａ,,,,Google,google,"Spring, sale"
+p115,2026-03-28T02:30:00Z,touch,webinar,,,,linkedin,,"Spring, sale"
+p36,2026-03-02T00:00:00Z,opportunity,,p36-0,,,,,
+p58,2026-03-22T00:30:00-05:30,touch,Ａ,,,,Google,organic,x
+p107,2026-03-09T00:00:00Z,opportunity,,p107-0,,,,,
+p35,2026-03-18T02:30:00+02:00,touch,,,,,,google,"Spring, sale"
+p45,2026-03-20T01:30:00Z,touch,größe,,,,linkedin,cpc,
+p115,2026-04-17T00:30:00+02:00,touch,größe,,,,linkedin,,
+p100,2026-04-15T01:30:00+02:00,touch,webinar,,,,news letter,organic,"Spring, sale"
+p27,2026-03-28T02:30:00-05:30,touch,,,,,,google,"Spring, sale"
+p76,2026-03-07T02:30:00+02:00,touch,paid-search,,,,,cpc,x
+p64,2026-03-04T01:30:00Z,touch,paid-search,,,,,Email,"Spring, sale"
+p104,2026-05-01T00:00:00Z,refund,,p104-0,0.01,,,,
+p75,2026-04-28T01:30:00+02:00,touch,😀x,,,,,google,x
+p32,2026-01-23T01:30:00+02:00,touch,paid-search,,,,,organic,x
+p7,2026-02-11T01:30:00Z,touch,😀x,,,,news letter,google,"Spring, sale"
+p118,2026-02-15T00:00:00Z,lead,,,,,,,
+p63,2026-01-28T00:30:00Z,touch,Email,,,,Google,,
+p76,2026-04-28T02:30:00-05:30,touch,Email,,,,,google,
+p16,2026-04-22T12:00:00Z,won,,p16-0,6476.35,,,,
+p96,2026-04-11T12:00:00Z,won,,p96-1,3.50,,,,
+p23,2026-02-05T02:30:00-05:30,touch,größe,,,,linkedin,cpc,"Spring, sale"
+p74,2026-03-04T00:30:00Z,touch,,,,,,,x
+p16,2026-03-02T00:00:00Z,opportunity,,p16-1,,,,,
+p35,2026-02-19T02:30:00+02:00,touch,paid-search,,,,,Email,x
+p12,2026-01-04T02:30:00-05:30,touch,😀x,,,,linkedin,organic,
+p44,2026-02-25T00:30:00+02:00,touch,paid-search,,,,,google,x
+p64,2026-04-08T12:00:00Z,won,,p64-0,8306.38,,,,
+p105,2026-04-16T12:00:00Z,won,,p105-1,6868.19,,,,
+p117,2026-01-28T01:30:00+02:00,touch,Ａ,,,,linkedin,Email,"Spring, sale"
+p57,2026-05-01T00:00:00Z,refund,,p57-2,3483.26,,,,
+p32,2026-01-24T01:30:00+02:00,touch,webinar,,,,linkedin,google,"Spring, sale"
+p22,2026-04-17T12:00:00Z,won,,p22-0,105.46,,,,
+p32,2026-02-10T00:00:00Z,lead,,,,,,,
+p41,2026-04-08T02:30:00+02:00,touch,größe,,,,Google,google,
+p45,2026-02-09T02:30:00-05:30,touch,paid-search,,,,,,
+p65,2026-04-10T12:00:00Z,won,,p65-0,5636.22,,,,
+p21,2026-03-07T00:30:00+02:00,touch,webinar,,,,news letter,,
+p54,2026-02-07T02:30:00-05:30,touch,😀x,,,,,google,x
+p96,2026-01-04T02:30:00+02:00,touch,Paid Search,,,,Google,Email,"Spring, sale"
+p64,2026-01-23T02:30:00Z,touch,größe,,,,linkedin,Email,
+p108,2026-04-14T02:30:00Z,touch,😀x,,,,news letter,Email,x
+p45,2026-01-14T01:30:00+02:00,touch,,,,,Google,cpc,x
+p65,2026-04-22T02:30:00Z,touch,größe,,,,linkedin,organic,
+p96,2026-04-18T12:00:00Z,won,,p96-2,3653.56,,,,
+p93,2026-02-04T02:30:00Z,touch,paid-search,,,,news letter,organic,"Spring, sale"
+p36,2026-04-24T12:00:00Z,won,,p36-2,2280.11,,,,
+p79,2026-01-20T01:30:00Z,touch,Ａ,,,,,Email,
+p72,2026-01-02T00:30:00Z,touch,,,,,,cpc,
+p16,2026-03-11T02:30:00Z,touch,😀x,,,,,cpc,
+p65,2026-03-01T00:30:00Z,touch,größe,,,,,cpc,"Spring, sale"
+p11,2026-03-23T00:00:00Z,opportunity,,p11-0,,,,,
+p37,2026-04-27T12:00:00Z,won,,p37-0,5434.13,,,,
+p40,2026-03-17T02:30:00-05:30,touch,Ａ,,,,Google,Email,
+p8,2026-04-23T12:00:00Z,won,,p8-1,2569.88,,,,
+p36,2026-02-06T01:30:00Z,touch,Ａ,,,,Google,organic,x
+p16,2026-05-01T00:00:00Z,refund,,p16-0,6476.35,,,,
+p67,2026-03-09T00:00:00Z,opportunity,,p67-0,,,,,
+p85,2026-02-09T00:00:00Z,lead,,,,,,,
+p102,2026-03-20T02:30:00-05:30,touch,😀x,,,,,,
+p40,2026-04-03T02:30:00+02:00,touch,größe,,,,,cpc,x
+p105,2026-04-15T12:00:00Z,won,,p105-0,1000.43,,,,
+p21,2026-01-21T01:30:00+02:00,touch,webinar,,,,linkedin,cpc,
+p52,2026-03-04T01:30:00Z,touch,paid-search,,,,news letter,organic,
+p28,2026-01-03T02:30:00+02:00,touch,,,,,news letter,google,"Spring, sale"
+p10,2026-02-05T02:30:00+02:00,touch,Paid Search,,,,news letter,,
+p83,2026-04-28T02:30:00Z,touch,Ａ,,,,Google,Email,x
+p36,2026-03-19T01:30:00+02:00,touch,Email,,,,,,
+p15,2026-03-12T00:30:00+02:00,touch,größe,,,,news letter,Email,"Spring, sale"
+p52,2026-04-25T12:00:00Z,won,,p52-0,7228.73,,,,
+p96,2026-04-21T02:30:00Z,touch,Email,,,,Google,organic,"Spring, sale"
+p94,2026-01-08T00:30:00-05:30,touch,paid-search,,,,linkedin,cpc,"Spring, sale"
+p35,2026-04-04T12:00:00Z,won,,p35-1,7173.91,,,,
+p50,2026-04-25T02:30:00-05:30,touch,,,,,news letter,google,
+p71,2026-03-19T02:30:00+02:00,touch,größe,,,,linkedin,organic,"Spring, sale"
+p40,2026-04-11T12:00:00Z,won,,p40-0,4880.24,,,,
+p119,2026-01-17T02:30:00-05:30,touch,paid-search,,,,news letter,cpc,x
+p69,2026-04-03T12:00:00Z,won,,p69-1,8661.90,,,,
+p113,2026-03-13T00:00:00Z,opportunity,,p113-0,,,,,
+p18,2026-03-12T00:00:00Z,opportunity,,p18-0,,,,,
+p29,2026-02-07T00:00:00Z,lead,,,,,,,
+p16,2026-03-01T00:00:00Z,opportunity,,p16-0,,,,,
+p75,2026-02-25T01:30:00Z,touch,Ａ,,,,news letter,cpc,"Spring, sale"
+p110,2026-03-23T02:30:00-05:30,touch,Paid Search,,,,Google,cpc,x
+p55,2026-04-08T12:00:00Z,won,,p55-0,6913.53,,,,
+p79,2026-02-09T02:30:00-05:30,touch,Ａ,,,,Google,google,x
+p54,2026-02-27T00:30:00+02:00,touch,Ａ,,,,news letter,google,
+p7,2026-03-03T00:00:00Z,opportunity,,p7-0,,,,,
+p57,2026-02-28T00:00:00Z,lead,,,,,,,
+p118,2026-04-19T02:30:00-05:30,touch,Ａ,,,,news letter,Email,"Spring, sale"
+p88,2026-03-11T00:30:00+02:00,touch,😀x,,,,,google,"Spring, sale"
+p16,2026-04-07T12:00:00Z,won,,p16-1,5274.68,,,,
+p29,2026-03-27T02:30:00-05:30,touch,Ａ,,,,news letter,google,
+p93,2026-02-23T01:30:00+02:00,touch,größe,,,,,Email,"Spring, sale"
+p45,2026-04-15T12:00:00Z,won,,p45-0,5024.37,,,,
+p23,2026-03-11T02:30:00Z,touch,😀x,,,,news letter,,
+p55,2026-01-03T00:30:00-05:30,touch,,,,,linkedin,,
+p73,2026-04-04T02:30:00+02:00,touch,😀x,,,,linkedin,organic,x
+p50,2026-04-19T12:00:00Z,won,,p50-0,1394.08,,,,
+p109,2026-04-03T12:00:00Z,won,,p109-1,7811.57,,,,
+p35,2026-03-09T00:00:00Z,opportunity,,p35-0,,,,,
+p68,2026-02-24T00:30:00Z,touch,Paid Search,,,,,Email,
+p112,2026-03-08T00:30:00Z,touch,Ａ,,,,news letter,google,x
+p31,2026-03-22T00:00:00Z,opportunity,,p31-0,,,,,
+p90,2026-02-27T02:30:00Z,touch,,,,,news letter,,x
+p11,2026-01-07T00:30:00+02:00,touch,webinar,,,,linkedin,,
+p56,2026-05-01T00:00:00Z,refund,,p56-1,0.01,,,,
+p65,2026-03-23T00:00:00Z,opportunity,,p65-0,,,,,
+p88,2026-01-15T01:30:00+02:00,touch,,,,,linkedin,,"Spring, sale"
+p100,2026-03-28T00:00:00Z,opportunity,,p100-2,,,,,
+p96,2026-05-01T00:00:00Z,refund,,p96-2,3653.56,,,,
+p69,2026-03-16T00:00:00Z,opportunity,,p69-1,,,,,
+p100,2026-01-25T00:30:00+02:00,touch,größe,,,,,organic,x
+p55,2026-02-03T01:30:00-05:30,touch,paid-search,,,,linkedin,Email,"Spring, sale"
+p104,2026-04-15T02:30:00+02:00,touch,😀x,,,,linkedin,,x
+p5,2026-04-24T12:00:00Z,won,,p5-0,6049.79,,,,
+p106,2026-04-28T12:00:00Z,won,,p106-0,3893.56,,,,
+p69,2026-04-18T01:30:00+02:00,touch,größe,,,,Google,organic,"Spring, sale"
+p109,2026-02-01T00:00:00Z,lead,,,,,,,
+p116,2026-04-23T12:00:00Z,won,,p116-1,3735.51,,,,
+p39,2026-02-16T00:00:00Z,lead,,,,,,,
+p109,2026-02-06T01:30:00Z,touch,,,,,Google,organic,
+p107,2026-04-21T12:00:00Z,won,,p107-2,9062.43,,,,
+p84,2026-01-16T01:30:00-05:30,touch,Email,,,,,cpc,"Spring, sale"
+p81,2026-02-24T00:30:00Z,touch,,,,,,google,x
+p55,2026-03-22T00:00:00Z,opportunity,,p55-1,,,,,
+p8,2026-02-16T00:00:00Z,lead,,,,,,,
+p33,2026-04-22T01:30:00+02:00,touch,😀x,,,,linkedin,cpc,
+p28,2026-02-16T00:00:00Z,lead,,,,,,,
+p5,2026-01-17T00:30:00Z,touch,Paid Search,,,,linkedin,organic,"Spring, sale"
+p117,2026-03-10T02:30:00-05:30,touch,webinar,,,,linkedin,Email,
+p119,2026-03-14T01:30:00-05:30,touch,Email,,,,,cpc,"Spring, sale"
+p36,2026-02-25T02:30:00Z,touch,Ａ,,,,Google,cpc,
+p45,2026-03-18T00:00:00Z,opportunity,,p45-0,,,,,
+p110,2026-05-01T00:00:00Z,refund,,p110-0,0.01,,,,
+p41,2026-03-04T00:30:00-05:30,touch,Ａ,,,,,,"Spring, sale"
+p38,2026-01-26T01:30:00-05:30,touch,größe,,,,linkedin,cpc,"Spring, sale"
+p4,2026-02-15T01:30:00Z,touch,größe,,,,,google,
+p77,2026-03-26T02:30:00-05:30,touch,größe,,,,news letter,organic,x
+p98,2026-04-23T02:30:00+02:00,touch,paid-search,,,,news letter,,x
+p75,2026-04-19T12:00:00Z,won,,p75-0,2854.16,,,,
+p17,2026-03-06T00:30:00+02:00,touch,😀x,,,,news letter,organic,
+p18,2026-04-27T12:00:00Z,won,,p18-2,3264.45,,,,
+p14,2026-03-20T00:30:00Z,touch,paid-search,,,,Google,cpc,x
+p59,2026-04-28T12:00:00Z,won,,p59-0,8784.75,,,,
+p49,2026-02-23T00:00:00Z,lead,,,,,,,
+p103,2026-02-11T00:30:00Z,touch,größe,,,,news letter,google,x
+p115,2026-01-26T01:30:00+02:00,touch,webinar,,,,,organic,
+p107,2026-01-01T00:30:00-05:30,touch,,,,,news letter,cpc,
+p20,2026-04-22T12:00:00Z,won,,p20-0,7902.10,,,,
+p27,2026-04-17T12:00:00Z,won,,p27-0,2828.57,,,,
+p89,2026-02-09T02:30:00-05:30,touch,Email,,,,Google,organic,"Spring, sale"
+p119,2026-02-27T00:30:00+02:00,touch,webinar,,,,Google,google,"Spring, sale"
+p49,2026-02-18T00:30:00+02:00,touch,😀x,,,,Google,organic,"Spring, sale"
+p9,2026-02-24T00:00:00Z,lead,,,,,,,
+p86,2026-01-03T00:30:00Z,touch,😀x,,,,news letter,,"Spring, sale"
+p55,2026-04-02T12:00:00Z,won,,p55-1,2912.22,,,,
+p22,2026-03-21T00:00:00Z,opportunity,,p22-0,,,,,
+p82,2026-03-13T01:30:00-05:30,touch,paid-search,,,,news letter,cpc,x
+p92,2026-01-18T01:30:00+02:00,touch,paid-search,,,,Google,,
+p56,2026-02-18T02:30:00+02:00,touch,,,,,,Email,
+p45,2026-05-01T00:00:00Z,refund,,p45-0,5024.37,,,,
+p59,2026-03-20T00:00:00Z,opportunity,,p59-0,,,,,
+p109,2026-03-20T01:30:00-05:30,touch,Ａ,,,,,,"Spring, sale"
+p110,2026-04-14T12:00:00Z,won,,p110-1,8879.46,,,,
+p76,2026-05-01T00:00:00Z,refund,,p76-1,0.01,,,,
+p79,2026-01-18T01:30:00-05:30,touch,größe,,,,,organic,
+p105,2026-05-01T00:00:00Z,refund,,p105-1,6868.19,,,,
+p18,2026-05-01T00:00:00Z,refund,,p18-0,0.01,,,,
+p71,2026-01-12T00:30:00Z,touch,Paid Search,,,,Google,,
+p17,2026-03-27T01:30:00Z,touch,😀x,,,,news letter,,x
+p106,2026-01-27T02:30:00+02:00,touch,Email,,,,linkedin,,
+p68,2026-03-17T01:30:00+02:00,touch,webinar,,,,Google,Email,
+p16,2026-01-08T02:30:00+02:00,touch,😀x,,,,Google,,
+p15,2026-04-03T00:30:00Z,touch,Paid Search,,,,Google,organic,x
+p6,2026-01-11T00:30:00Z,touch,Ａ,,,,news letter,cpc,"Spring, sale"
+p88,2026-01-15T01:30:00Z,touch,Email,,,,news letter,organic,"Spring, sale"
+p114,2026-04-13T12:00:00Z,won,,p114-2,4799.45,,,,
+p54,2026-02-12T02:30:00-05:30,touch,Ａ,,,,linkedin,Email,"Spring, sale"
+p56,2026-02-08T00:00:00Z,lead,,,,,,,
+p114,2026-03-16T02:30:00Z,touch,Paid Search,,,,,Email,
+p17,2026-04-06T02:30:00-05:30,touch,😀x,,,,,google,x
+p62,2026-04-23T00:30:00-05:30,touch,,,,,Google,organic,
+p79,2026-01-17T02:30:00-05:30,touch,Ａ,,,,news letter,Email,x
+p55,2026-03-15T02:30:00-05:30,touch,,,,,Google,Email,
+p25,2026-02-13T00:00:00Z,lead,,,,,,,
+p20,2026-03-18T00:00:00Z,opportunity,,p20-0,,,,,
+p29,2026-03-12T00:30:00-05:30,touch,😀x,,,,,,"Spring, sale"
+p76,2026-02-20T00:00:00Z,lead,,,,,,,
+p7,2026-02-01T00:00:00Z,lead,,,,,,,
+p15,2026-04-25T01:30:00-05:30,touch,Ａ,,,,Google,organic,"Spring, sale"
+p100,2026-04-06T12:00:00Z,won,,p100-0,4480.61,,,,
+p91,2026-03-08T00:30:00Z,touch,Paid Search,,,,Google,cpc,x
+p52,2026-02-02T00:00:00Z,lead,,,,,,,
+p7,2026-01-16T00:30:00Z,touch,paid-search,,,,Google,cpc,x
+p19,2026-02-19T02:30:00Z,touch,webinar,,,,linkedin,cpc,
+p70,2026-03-15T01:30:00-05:30,touch,Email,,,,news letter,google,x
+p0,2026-02-07T02:30:00-05:30,touch,Ａ,,,,,,"Spring, sale"
+p65,2026-04-22T00:30:00Z,touch,Paid Search,,,,news letter,cpc,"Spring, sale"
+p117,2026-03-08T02:30:00Z,touch,Ａ,,,,,Email,x
+p98,2026-04-05T12:00:00Z,won,,p98-0,3379.62,,,,
+p76,2026-04-12T02:30:00-05:30,touch,Ａ,,,,linkedin,Email,x
+p24,2026-02-09T01:30:00-05:30,touch,paid-search,,,,Google,organic,"Spring, sale"
+p60,2026-02-19T00:00:00Z,lead,,,,,,,
+p14,2026-05-01T00:00:00Z,refund,,p14-0,0.01,,,,
+p96,2026-03-14T00:00:00Z,opportunity,,p96-2,,,,,
+p82,2026-01-03T02:30:00Z,touch,webinar,,,,news letter,Email,"Spring, sale"
+p100,2026-02-05T01:30:00-05:30,touch,Email,,,,linkedin,google,"Spring, sale"
+p32,2026-02-07T01:30:00-05:30,touch,größe,,,,,organic,"Spring, sale"
+p50,2026-04-27T01:30:00Z,touch,größe,,,,news letter,google,
+p34,2026-02-19T02:30:00+02:00,touch,größe,,,,,,
+p87,2026-04-03T00:30:00-05:30,touch,😀x,,,,news letter,organic,
+p26,2026-03-24T02:30:00-05:30,touch,,,,,linkedin,,
+p63,2026-04-23T12:00:00Z,won,,p63-0,1168.31,,,,
+p107,2026-03-05T02:30:00Z,touch,größe,,,,linkedin,organic,x
+p116,2026-04-26T01:30:00+02:00,touch,paid-search,,,,Google,organic,"Spring, sale"
+p27,2026-04-18T00:30:00-05:30,touch,größe,,,,,google,"Spring, sale"
+p24,2026-04-19T00:30:00-05:30,touch,Email,,,,news letter,,"Spring, sale"
+p86,2026-03-19T02:30:00+02:00,touch,größe,,,,news letter,Email,"Spring, sale"
+p23,2026-01-06T01:30:00Z,touch,Ａ,,,,linkedin,google,
+p67,2026-04-10T12:00:00Z,won,,p67-0,8717.08,,,,
+p103,2026-04-12T00:30:00Z,touch,webinar,,,,news letter,cpc,
+p53,2026-01-07T01:30:00-05:30,touch,größe,,,,linkedin,cpc,x
+p50,2026-04-13T01:30:00-05:30,touch,webinar,,,,Google,cpc,
+p118,2026-03-07T01:30:00-05:30,touch,paid-search,,,,,organic,
+p61,2026-02-14T00:00:00Z,lead,,,,,,,
+p77,2026-03-04T02:30:00-05:30,touch,Paid Search,,,,linkedin,,x
+p43,2026-02-28T01:30:00Z,touch,webinar,,,,linkedin,cpc,"Spring, sale"
+p30,2026-02-22T00:00:00Z,lead,,,,,,,
+p113,2026-03-25T02:30:00-05:30,touch,paid-search,,,,linkedin,,
+p115,2026-03-21T01:30:00Z,touch,paid-search,,,,,google,"Spring, sale"
+p102,2026-04-11T00:30:00Z,touch,Paid Search,,,,,cpc,"Spring, sale"
+p52,2026-03-19T01:30:00+02:00,touch,Ａ,,,,linkedin,google,
+p73,2026-01-23T00:30:00+02:00,touch,Ａ,,,,linkedin,google,x
+p64,2026-02-09T00:30:00+02:00,touch,webinar,,,,Google,Email,x
+p44,2026-02-18T00:30:00-05:30,touch,Email,,,,,google,"Spring, sale"
+p5,2026-03-16T00:00:00Z,opportunity,,p5-0,,,,,
+p55,2026-03-08T00:00:00Z,opportunity,,p55-0,,,,,
+p2,2026-04-05T00:30:00Z,touch,😀x,,,,,cpc,"Spring, sale"
+p103,2026-01-09T00:30:00-05:30,touch,größe,,,,linkedin,Email,"Spring, sale"
+p98,2026-02-11T00:30:00Z,touch,Email,,,,linkedin,google,
+p52,2026-05-01T00:00:00Z,refund,,p52-0,7228.73,,,,
+p21,2026-01-10T01:30:00Z,touch,paid-search,,,,news letter,,
+p9,2026-04-23T00:30:00Z,touch,😀x,,,,,organic,x
+p111,2026-02-27T01:30:00+02:00,touch,😀x,,,,,cpc,"Spring, sale"
+p71,2026-04-03T02:30:00+02:00,touch,,,,,Google,cpc,x
+p15,2026-02-06T02:30:00Z,touch,Paid Search,,,,news letter,Email,
+p96,2026-05-01T00:00:00Z,refund,,p96-1,0.01,,,,
+p36,2026-04-21T12:00:00Z,won,,p36-0,6755.38,,,,
+p13,2026-04-26T12:00:00Z,won,,p13-0,8196.33,,,,
+p111,2026-04-06T12:00:00Z,won,,p111-0,3101.38,,,,
+p15,2026-02-21T02:30:00Z,touch,paid-search,,,,news letter,google,
+p110,2026-04-12T12:00:00Z,won,,p110-2,4472.63,,,,
+p36,2026-05-01T00:00:00Z,refund,,p36-2,0.01,,,,
+p11,2026-03-01T01:30:00Z,touch,größe,,,,,cpc,"Spring, sale"
+p114,2026-04-10T12:00:00Z,won,,p114-1,3742.81,,,,
+p52,2026-04-11T01:30:00Z,touch,webinar,,,,news letter,google,
+p102,2026-02-19T00:00:00Z,lead,,,,,,,
+p5,2026-01-26T02:30:00-05:30,touch,Paid Search,,,,,organic,"Spring, sale"
+p74,2026-03-27T02:30:00-05:30,touch,größe,,,,linkedin,cpc,
+p71,2026-03-21T00:00:00Z,opportunity,,p71-1,,,,,
+p78,2026-04-04T00:30:00Z,touch,Paid Search,,,,Google,google,
+p70,2026-03-19T00:00:00Z,opportunity,,p70-0,,,,,
+p50,2026-01-21T01:30:00-05:30,touch,,,,,,cpc,"Spring, sale"
+p7,2026-04-26T12:00:00Z,won,,p7-1,4832.02,,,,
+p13,2026-03-27T00:00:00Z,opportunity,,p13-0,,,,,
+p83,2026-04-04T12:00:00Z,won,,p83-0,8613.45,,,,
+p89,2026-04-08T12:00:00Z,won,,p89-0,3882.55,,,,

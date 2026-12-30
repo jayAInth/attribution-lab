@@ -1,655 +1,149 @@
-# HubSpot Integration System
+# Attribution lab
 
-**Status: ✅ PRODUCTION READY + 🎯 HYBRID n8n INTEGRATION**
+Shows which marketing contacts led to a sale under nine attribution models, and how much the answer depends on the model you pick.
 
-A comprehensive **Hybrid LangChain + n8n** system for HubSpot CRM attribution, ad-platform signaling, and marketing governance with enterprise-grade error handling, validation, and monitoring.
+![Credit by channel under the last-touch model, with the range across all models and the known true effect](docs/screenshot.png)
 
-## 🚀 Hybrid Architecture + n8n Cloud
+- **Python library and command line:** exact cents, nine models, strict CSV import, data checks.
+- **Website:** the same calculation in your browser. An uploaded file never leaves it.
+- **Analyst agent and MCP server:** answer questions with read-only tools. A number that no tool returned is not shown.
+- **HubSpot connector:** read-only. **Not yet tested against a live HubSpot account.**
 
-This system uses a **hybrid architecture** combining:
-- **LangChain** for intelligent attribution reasoning and AI-powered decisions
-- **n8n Cloud** (https://your-instance.app.n8n.cloud) for visual workflow orchestration
+## Quick start
 
-**Why hybrid?** Each tool excels at different things:
-- **n8n** is perfect for orchestrating work across systems—visual workflows that your teams can see and modify
-- **LangChain** is perfect for the intelligent parts—the attribution reasoning that requires AI
-
-### 🎯 Quick Start (5 minutes)
-See **[QUICK_START_CLOUD.md](QUICK_START_CLOUD.md)** for fastest setup with your n8n Cloud instance!
-
-### 📚 Complete Documentation
-- **[QUICK_START_CLOUD.md](QUICK_START_CLOUD.md)** - 5-minute setup guide
-- **[N8N_CLOUD_SETUP.md](N8N_CLOUD_SETUP.md)** - Detailed cloud setup & tunneling
-- **[N8N_INTEGRATION.md](N8N_INTEGRATION.md)** - Complete integration documentation
-
-## Overview
-
-This system implements a complete HubSpot integration with the following capabilities:
-
-### 🎯 CRM Attribution & Data Model
-- Multi-touch attribution models (First Touch, Last Touch, Linear, W-Shaped, Full Path)
-- HubSpot tracking code installation with UTM and click ID capture
-- Multi-session tracking across the customer journey
-- Lifecycle stage management and automation
-- Partner/affiliate tracking and attribution
-
-### 📡 Ad-Platform Signaling
-- Real-time conversion event syncing to Google Ads, Facebook Ads, and LinkedIn Ads
-- Enhanced conversion tracking with hashed user data
-- Click ID capture and linking (GCLID, FBCLID, etc.)
-- Cross-platform campaign performance analysis
-- Automated conversion event mapping
-
-### 📊 Governance & Enablement
-- Standardized UTM parameter naming conventions
-- Compliant tracking URL builder
-- Team training documentation and guides
-- Data quality auditing and reporting
-- System scalability planning
-
-### 🤖 RAG (Retrieval-Augmented Generation)
-- Supabase vector store integration
-- OpenAI embeddings for semantic search
-- Document ingestion and knowledge base management
-- Context-aware responses using organization documentation
-- Scalable vector similarity search
-
-### 🔄 n8n Hybrid Integration (NEW!)
-- Visual workflow orchestration for operations teams
-- Bidirectional communication with LangChain intelligence
-- Pre-built workflows: Attribution pipeline, Campaign reporting, Data quality audits
-- Human-in-the-loop approval workflows for high-value attributions
-- Multi-system coordination (HubSpot → LangChain → Ad Platforms → Slack)
-- Scheduled jobs with monitoring and alerting
-- Team-friendly workflow builder—no coding required for ops teams
-
-### 🛡️ Production Features
-- **Error Handling**: Comprehensive custom exceptions with retry logic
-- **Input Validation**: Strict Pydantic validators for all data models
-- **Health Monitoring**: Real-time system health checks for all components
-- **Logging**: Correlation ID support for request tracing
-- **Configuration Validation**: Automatic validation of API keys and settings
-- **Test Coverage**: 37 passing tests across all modules
-
-## Architecture
-
-### Hybrid System Architecture
-
-```
-┌─────────────────────────────────────────────────────────┐
-│                    n8n Workflows                        │
-│  ┌────────────┐  ┌────────────┐  ┌────────────┐         │
-│  │Attribution │  │  Campaign  │  │Data Quality│         │
-│  │  Pipeline  │  │  Reporting │  │   Audit    │         │
-│  └──────┬─────┘  └──────┬─────┘  └──────┬─────┘         │
-│         │                │                │             │
-│         │    Orchestration Layer          │             │
-└─────────┼────────────────┼────────────────┼─────────────┘
-          │                │                │
-          │           HTTP/Webhooks         │
-          ▼                ▼                ▼
-┌─────────────────────────────────────────────────────────┐
-│              FastAPI REST API Server                    │
-│  • Attribution endpoints    • n8n integration endpoints │
-│  • Health checks           • Webhook receivers          │
-│  • Campaign metrics        • RAG queries                │
-└─────────────────┬───────────────────────────────────────┘
-                  │
-                  ▼
-┌─────────────────────────────────────────────────────────┐
-│            LangChain Intelligence Layer                 │
-│  • Attribution Agent    • Multi-touch models            │
-│  • RAG Knowledge Base   • UTM validation                │
-│  • Ad platform sync     • Decision making               │
-└─────────────────────────────────────────────────────────┘
-```
-
-### File Structure
-
-```
-hubspot_integration/
-├── api_server.py                    # FastAPI REST API server with n8n endpoints
-├── config.py                        # Configuration with validation
-├── requirements.txt                 # Python dependencies
-├── .env.example                     # Environment variables template
-├── models/
-│   ├── __init__.py
-│   └── attribution.py              # Data models with validation
-├── modules/
-│   ├── __init__.py
-│   ├── crm_attribution.py          # CRM & Attribution module
-│   ├── ad_platform_signaling.py    # Ad platform integration with retry
-│   ├── rag_system.py               # RAG knowledge base system
-│   ├── n8n_integration.py          # n8n workflow integration
-│   ├── health_check.py             # System health monitoring
-│   ├── logging_utils.py            # Enhanced logging utilities
-│   └── exceptions.py               # Custom exception classes
-├── database/
-│   ├── __init__.py
-│   └── models.py                   # SQLAlchemy database models
-├── n8n_workflows/                   # n8n workflow templates
-│   ├── README.md                   # n8n workflow documentation
-│   ├── attribution_pipeline.json   # Attribution with approval workflow
-│   ├── campaign_reporting.json     # Weekly campaign reports
-│   └── data_quality_audit.json     # Daily data quality checks
-└── Documentation files:
-    ├── README.md                    # This file - complete system documentation
-    ├── START_HERE.md               # Quick start guide
-    ├── QUICK_START_CLOUD.md        # 5-minute n8n Cloud setup
-    ├── N8N_CLOUD_SETUP.md          # Detailed cloud setup with tunneling
-    └── N8N_INTEGRATION.md          # Complete n8n integration guide
-```
-
-## Quick Start: n8n Cloud Hybrid System
-
-**Your n8n Cloud:** https://your-instance.app.n8n.cloud
-
-Get started in 5 minutes:
-
-1. **Install ngrok** (for tunneling to cloud):
-   ```bash
-   choco install ngrok  # Windows
-   ngrok config add-authtoken YOUR_TOKEN  # Get token from ngrok.com
-   ```
-
-2. **Start API + Tunnel:**
-   ```bash
-   # Terminal 1
-   python api_server.py
-
-   # Terminal 2
-   ngrok http 8000
-   ```
-
-3. **Configure n8n Cloud:**
-   - Go to https://your-instance.app.n8n.cloud
-   - Settings → Environments → Add Variable
-   - Name: `LANGCHAIN_API_URL`
-   - Value: Your ngrok HTTPS URL (e.g., `https://abc123.ngrok-free.app`)
-
-4. **Import workflows:**
-   - Import from `n8n_workflows/` directory
-   - Configure credentials (HubSpot, Slack, Email)
-   - Activate workflows
-
-**Complete 5-minute guide:** [QUICK_START_CLOUD.md](QUICK_START_CLOUD.md)
-**Detailed setup:** [N8N_CLOUD_SETUP.md](N8N_CLOUD_SETUP.md)
-
-## Installation
-
-### Prerequisites
-
-- Python 3.11 or 3.12 (recommended for best compatibility)
-- HubSpot account with API access
-- OpenAI API key (for LangChain agent and embeddings)
-- **n8n Cloud account** (https://your-instance.app.n8n.cloud - configured)
-- **ngrok account** (for tunneling to n8n Cloud - get free account at ngrok.com)
-- Supabase account (optional, for RAG features)
-- Google Ads, Facebook Ads, and/or LinkedIn Ads accounts (optional)
-- PostgreSQL database (optional, for local attribution storage)
-
-### Setup Steps
-
-1. **Clone or download the repository:**
-   ```bash
-   cd hubspot_integration
-   ```
-
-2. **Create virtual environment:**
-   ```bash
-   python -m venv venv
-
-   # Windows
-   venv\Scripts\activate
-
-   # Linux/Mac
-   source venv/bin/activate
-   ```
-
-3. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. **Configure environment variables:**
-   ```bash
-   # Copy the example env file
-   cp .env.example .env
-
-   # Edit .env and add your API keys and credentials
-   ```
-
-5. **Set up HubSpot:**
-   - Generate HubSpot Private App access token
-   - Add token to `.env` file
-   - Note your HubSpot Portal ID
-
-6. **Set up Supabase (Optional - for RAG features):**
-   - Create a Supabase project at https://supabase.com
-   - Enable pgvector extension in SQL Editor
-   - Add Supabase URL and keys to `.env` file
-   - Note: RAG features are optional and used for knowledge base queries
-
-7. **Start the API server:**
-   ```bash
-   python api_server.py
-   ```
-
-   The server will start at: http://localhost:8000
-   - View API docs at: http://localhost:8000/docs
-   - Check health at: http://localhost:8000/health
-
-8. **Set up n8n and workflows:**
-   - See **[QUICK_START_CLOUD.md](QUICK_START_CLOUD.md)** for fastest 5-minute setup
-   - See **[N8N_CLOUD_SETUP.md](N8N_CLOUD_SETUP.md)** for detailed setup instructions
-   - See **[N8N_INTEGRATION.md](N8N_INTEGRATION.md)** for complete integration guide
-
-## Configuration
-
-### Environment Variables
-
-Edit `.env` file with your credentials:
-
-```env
-# Required - HubSpot Configuration
-HUBSPOT_API_KEY=your_hubspot_private_app_token_here
-HUBSPOT_PORTAL_ID=your_hubspot_portal_id_here
-
-# Required - OpenAI Configuration
-OPENAI_API_KEY=your_openai_api_key_here
-
-# Optional - Google Ads Integration
-GOOGLE_ADS_CLIENT_ID=
-GOOGLE_ADS_CLIENT_SECRET=
-GOOGLE_ADS_DEVELOPER_TOKEN=
-GOOGLE_ADS_REFRESH_TOKEN=
-GOOGLE_ADS_CUSTOMER_ID=
-
-# Optional - Facebook Ads Integration
-FACEBOOK_ACCESS_TOKEN=
-FACEBOOK_AD_ACCOUNT_ID=
-FACEBOOK_APP_ID=
-FACEBOOK_APP_SECRET=
-
-# Optional - LinkedIn Ads Integration
-LINKEDIN_ACCESS_TOKEN=
-LINKEDIN_AD_ACCOUNT_ID=
-
-# Optional - Database Configuration
-DATABASE_URL=postgresql://user:password@localhost:5432/company_attribution
-
-# Optional - Supabase Configuration (for RAG features)
-SUPABASE_URL=
-SUPABASE_KEY=
-SUPABASE_SERVICE_ROLE_KEY=
-
-# Optional - Attribution Configuration
-ATTRIBUTION_MODEL=w_shaped  # Options: first_touch, last_touch, linear, w_shaped, full_path
-ATTRIBUTION_LOOKBACK_DAYS=90
-
-# Optional - Logging Configuration
-LOG_LEVEL=INFO
-LOG_FILE_PATH=./logs/company_hubspot.log
-```
-
-### Attribution Models
-
-Choose your attribution model in `.env`:
-
-- **first_touch**: 100% credit to first touchpoint
-- **last_touch**: 100% credit to last touchpoint
-- **linear**: Equal credit to all touchpoints
-- **w_shaped**: 30% first, 30% middle milestone, 30% last, 10% distributed
-- **full_path**: 22.5% to each key milestone, 10% distributed
-
-## Usage
-
-### API Server
-
-Start the FastAPI server:
+You need [uv](https://docs.astral.sh/uv/). No key or account is needed.
 
 ```bash
-python api_server.py
+uv sync
+uv run attribution-lab sample --out sample.csv     # synthetic data with known true effects
+uv run attribution-lab check sample.csv            # what limits the result
+uv run attribution-lab report sample.csv           # all nine models side by side
+uv run attribution-lab ask --recorded              # recorded agent answers, marked as recorded
 ```
 
-The API server provides endpoints for n8n workflows and direct programmatic access:
-- **Health Check:** GET `/health`
-- **Attribution:** POST `/n8n/attribution`
-- **Ad Sync:** POST `/n8n/ad-sync`
-- **AI Query:** POST `/n8n/agent/query`
-- **Data Audit:** POST `/n8n/audit`
-- **API Docs:** http://localhost:8000/docs
-
-### Programmatic Usage
-
-```python
-from modules.crm_attribution import CRMAttributionManager
-from modules.ad_platform_signaling import AdPlatformSignalingManager
-from config import settings
-
-# Initialize managers
-crm_manager = CRMAttributionManager(settings)
-ad_manager = AdPlatformSignalingManager(settings)
-
-# Calculate attribution
-attribution = crm_manager.calculate_attribution(
-    contact_id="123456",
-    total_value=5000.00,
-    model_type="w_shaped"
-)
-
-# Sync conversion event
-from models.attribution import LifecycleStage
-
-conversion = ad_manager.sync_lifecycle_conversion(
-    contact_id="123456",
-    from_stage=LifecycleStage.LEAD,
-    to_stage=LifecycleStage.CUSTOMER,
-    conversion_value=5000.00
-)
-```
-
-### Using with n8n Workflows
-
-The primary usage pattern is through n8n workflows that call the API:
-
-1. **Attribution Pipeline:** Automatically calculates attribution when deals close in HubSpot
-2. **Campaign Reporting:** Generates weekly performance reports via scheduled workflow
-3. **Data Quality Audit:** Runs daily data quality checks with automated alerts
-
-See **[N8N_INTEGRATION.md](N8N_INTEGRATION.md)** for complete workflow documentation.
-
-### Web Tracking Implementation
-
-1. **Generate tracking code:**
-   ```python
-   from modules.crm_attribution import CRMAttributionManager
-   from config import settings
-
-   crm_manager = CRMAttributionManager(settings)
-   tracking_code = crm_manager.install_tracking_code()
-   ```
-
-2. **Install on website:**
-   Add the generated tracking code to all web pages, preferably in the `<head>` section.
-
-3. **Verify installation:**
-   - Visit your website with UTM parameters
-   - Check HubSpot contact record for captured data
-   - Verify custom properties are populated
-
-## Key Features
-
-### 1. Multi-Touch Attribution
-
-Track and attribute revenue across multiple customer touchpoints:
-
-```python
-from modules.crm_attribution import CRMAttributionManager
-from models.attribution import Touchpoint, UTMParameters, ClickID
-from datetime import datetime
-from config import settings
-
-crm_manager = CRMAttributionManager(settings)
-
-# Capture touchpoint
-touchpoint = Touchpoint(
-    contact_id="123456",
-    timestamp=datetime.now(),
-    touchpoint_type="paid_search",
-    utm_parameters=UTMParameters(
-        utm_source="google",
-        utm_medium="cpc",
-        utm_campaign="2025_q1_brand"
-    ),
-    click_ids=ClickID(gclid="abc123xyz")
-)
-
-crm_manager.capture_touchpoint("123456", touchpoint)
-```
-
-### 2. Real-Time Ad Platform Syncing
-
-Automatically sync conversion events to ad platforms:
-
-```python
-from modules.ad_platform_signaling import AdPlatformSignalingManager
-from models.attribution import LifecycleStage
-from config import settings
-
-ad_manager = AdPlatformSignalingManager(settings)
-
-# Lifecycle changes automatically trigger ad platform syncing
-conversion = ad_manager.sync_lifecycle_conversion(
-    contact_id="123456",
-    from_stage=LifecycleStage.MARKETING_QUALIFIED_LEAD,
-    to_stage=LifecycleStage.CUSTOMER,
-    conversion_value=5000.00
-)
-
-print(f"Synced to: {conversion.synced_to_ad_platforms}")
-# Output: ['google_ads', 'facebook_ads', 'linkedin_ads']
-```
-
-### 3. AI-Powered Decision Support
-
-Query the LangChain intelligence layer via API:
+Website (Node 24):
 
 ```bash
-curl -X POST http://localhost:8000/n8n/agent/query \
-  -H "Content-Type: application/json" \
-  -d '{
-    "query": "Which attribution model should I use for a SaaS customer with 8 touchpoints?",
-    "context": {"industry": "SaaS", "touchpoint_count": 8}
-  }'
+cd web && npm ci && npm run dev                    # http://localhost:4861
 ```
 
-### 4. n8n Workflow Orchestration
+Your own data is one CSV with one row per event:
 
-Visual workflows handle multi-system coordination:
-
-- **Attribution Pipeline:** Automatic calculation on deal close with approval for high-value deals
-- **Campaign Reporting:** Weekly performance reports sent to stakeholders
-- **Data Quality Audit:** Daily monitoring with alerts for data issues
-
-See **[n8n_workflows/README.md](n8n_workflows/README.md)** for complete workflow documentation.
-
-## HubSpot Workflows
-
-The system works with HubSpot workflows for lifecycle stage automation:
-
-1. **Lead Enrichment**: Automatically enrich contact data from UTM parameters
-2. **MQL Conversion**: Update lifecycle stage and trigger ad platform sync
-3. **SQL Conversion**: Sales qualification triggers
-4. **Opportunity Creation**: Deal creation and attribution update
-5. **Customer Conversion**: Final attribution calculation and revenue sync
-
-These workflows are configured in HubSpot and can trigger n8n workflows via webhooks for advanced orchestration. See **[N8N_INTEGRATION.md](N8N_INTEGRATION.md)** for webhook configuration.
-
-## Ad Platform Setup
-
-### Google Ads
-
-1. Enable enhanced conversions in Google Ads
-2. Set up conversion actions for each lifecycle stage
-3. Configure API access and add credentials to `.env`
-4. Map conversion actions in `ad_platform_signaling.py`
-
-### Facebook Ads
-
-1. Set up Facebook Pixel on website
-2. Configure Conversions API
-3. Create custom conversion events
-4. Add credentials to `.env`
-
-### LinkedIn Ads
-
-1. Install LinkedIn Insight Tag
-2. Set up conversion tracking in Campaign Manager
-3. Configure API access
-4. Add credentials to `.env`
-
-## Data Model
-
-### Contact Properties (Custom)
-
-- `first_touch_utm_source`: First touchpoint source
-- `first_touch_utm_campaign`: First touchpoint campaign
-- `last_touch_utm_source`: Most recent touchpoint source
-- `last_touch_utm_campaign`: Most recent touchpoint campaign
-- `all_touchpoints_json`: Complete touchpoint history
-- `gclid`: Google Click ID
-- `fbclid`: Facebook Click ID
-- `partner_id`: Partner/Affiliate ID
-- `attributed_revenue`: Total attributed revenue
-
-### Lifecycle Stages
-
-- Subscriber
-- Lead
-- Marketing Qualified Lead (MQL)
-- Sales Qualified Lead (SQL)
-- Opportunity
-- Customer
-- Evangelist
-
-## Documentation
-
-The system includes comprehensive documentation:
-
-### Getting Started
-- **[START_HERE.md](START_HERE.md)**: Start here! Quick orientation to the hybrid system
-- **[QUICK_START_CLOUD.md](QUICK_START_CLOUD.md)**: 5-minute setup guide for n8n Cloud
-- **[N8N_CLOUD_SETUP.md](N8N_CLOUD_SETUP.md)**: Detailed cloud setup with tunneling options
-
-### Reference Documentation
-- **[README.md](README.md)**: This file - complete system documentation
-- **[N8N_INTEGRATION.md](N8N_INTEGRATION.md)**: Complete n8n integration guide
-- **[n8n_workflows/README.md](n8n_workflows/README.md)**: Workflow-specific documentation
-
-## Monitoring & Logging
-
-Logs are stored in `logs/company_hubspot.log` with rotation and retention policies.
-
-Log levels:
-- DEBUG: Detailed debugging information
-- INFO: General information
-- WARNING: Warning messages
-- ERROR: Error messages
-
-Configure log level in `.env`:
-```env
-LOG_LEVEL=INFO
+```csv
+contact_id,timestamp,event,channel,deal_id,amount
+anna,2026-02-02T09:00:00Z,touch,webinar,,
+anna,2026-02-09T18:31:00Z,lead,,,
+anna,2026-02-21T10:00:00Z,opportunity,,A-1,
+anna,2026-03-03T15:00:00Z,won,,A-1,4800.00
 ```
 
-## Scalability
+Events are `touch`, `lead`, `opportunity`, `won` and `refund`. Optional columns: `currency`, `utm_source`, `utm_medium`, `utm_campaign`. If `channel` is empty it is worked out from the UTM values. Times need a zone, or pass `--assume-timezone Europe/Berlin`. A file with problems is refused with line numbers. Contact ids are replaced by keyed hashes and unknown columns such as names are dropped.
 
-The system is designed for scalability with:
+### Live answers
 
-- **Multi-domain tracking:** Support for tracking across multiple domains
-- **Extensible ad platform integration:** Easy addition of new ad platforms
-- **n8n orchestration:** Distribute workloads across multiple workflows
-- **API rate limiting:** Built-in rate limiting for API endpoints
-- **Horizontal scaling:** Deploy multiple API instances behind a load balancer
-- **Cloud deployment:** Deploy n8n Cloud + API to cloud providers
-
-For production deployment at scale, consider:
-- Using PostgreSQL for attribution data storage
-- Implementing Redis for caching
-- Setting up monitoring with Datadog or New Relic
-- Using message queues (RabbitMQ/Redis) for async processing
-
-## Best Practices
-
-1. **UTM Parameters**: Always use standardized, lowercase UTM parameters
-2. **Testing**: Test all tracking URLs before launching campaigns
-3. **Documentation**: Keep team documentation up to date
-4. **Auditing**: Run data quality audits monthly
-5. **Training**: Conduct quarterly team training sessions
-6. **Monitoring**: Monitor logs for errors and warnings
-7. **Compliance**: Ensure GDPR compliance for data collection
-
-## Troubleshooting
-
-### Common Issues
-
-**Issue**: Custom properties not appearing in HubSpot
-- **Solution**: Run `create_custom_contact_properties()` again
-- **Check**: Verify API permissions
-
-**Issue**: Conversion events not syncing to ad platforms
-- **Solution**: Verify API credentials in `.env`
-- **Check**: Ensure click IDs are being captured
-
-**Issue**: Attribution calculations are incorrect
-- **Solution**: Verify touchpoint data is complete
-- **Check**: Run data quality audit
-
-## API Server
-
-The project includes a FastAPI REST API server for programmatic access and n8n integration:
-
-### Starting the API Server
+Any OpenAI-compatible endpoint that supports `response_format: json_schema` works.
 
 ```bash
-# Direct execution (recommended)
-python api_server.py
-
-# Using uvicorn directly (for development)
-uvicorn api_server:app --reload --host 0.0.0.0 --port 8000
+export LLM_BASE_URL=... LLM_API_KEY=... LLM_MODEL=...
+uv run attribution-lab ask sample.csv "Which channel depends most on the model?"
 ```
 
-The server will start at http://localhost:8000
+As an MCP server, for a client that starts local servers: `uv run attribution-lab mcp sample.csv`
 
-### API Endpoints
+### HubSpot
 
-- **GET /**: Root endpoint with service information
-- **GET /health**: Comprehensive health check
-- **GET /health/components/{component_name}**: Check specific component health
-- **GET /attribution/contact/{contact_id}**: Get attribution for a contact
-- **GET /attribution/summary**: Get attribution summary
-- **GET /campaigns**: List all campaigns with metrics
-- **GET /campaigns/{utm_campaign}**: Get specific campaign metrics
-- **POST /rag/query**: Query the RAG knowledge base
-- **GET /rag/stats**: Get RAG knowledge base statistics
-- **GET /etl/jobs**: List ETL job executions
-- **POST /etl/sync/contacts**: Trigger manual contact sync
+```bash
+export HUBSPOT_ACCESS_TOKEN=...    # scopes: crm.objects.deals.read, crm.objects.contacts.read
+uv run attribution-lab hubspot-pull --out hubspot.csv
+```
 
-### API Documentation
+It reads the history of each contact's latest traffic source as touches, the first "lead" stage as the lead date, and the deal's create date as the opportunity date. It sends GET requests only and never asks for names or email addresses.
 
-Once the server is running, visit:
-- **Swagger UI**: http://localhost:8000/docs
-- **ReDoc**: http://localhost:8000/redoc
+## How it works
+
+```mermaid
+flowchart LR
+  CSV[Journey CSV] --> I[Import: check, hash, drop]
+  H[HubSpot, read only] --> CSV
+  S[Synthetic data, known truth] --> CSV
+  I --> M[9 models, whole cents]
+  M --> R[Report and website]
+  M --> T[Read-only tools]
+  T --> A[Agent] --> N{Every number in a tool result?}
+  N -- yes --> O[Answer]
+  N -- no --> A
+  T --> P[MCP server]
+```
+
+Each model turns a journey into whole-number weights. One function splits the cents, so credit always adds up to revenue. Python and TypeScript have to give the same cents on the same files in `fixtures/golden`.
+
+## Results
+
+Measured on 30 December 2026. All data is synthetic.
+
+### Which model is closest to the truth?
+
+Average part of the credit that sits on the wrong channel, in percentage points, with the 95% interval of the average. 200 data sets per situation, 2,000 people each. Lower is better.
+
+| Model | Fair test | Search takes the credit | Slow decisions |
+|---|---:|---:|---:|
+| First touch | 24.6 (24.2 to 25.0) | 24.8 (24.5 to 25.2) | **15.3** (15.0 to 15.7) |
+| Last touch | **10.8** (10.4 to 11.1) | 22.9 (22.6 to 23.3) | 34.9 (34.5 to 35.3) |
+| Linear | 19.0 (18.8 to 19.2) | 21.7 (21.5 to 21.9) | 19.0 (18.8 to 19.3) |
+| Time decay | 14.2 (13.9 to 14.4) | 23.3 (23.1 to 23.6) | 29.9 (29.5 to 30.2) |
+| Position-based | 17.9 (17.6 to 18.1) | 21.4 (21.2 to 21.6) | 19.5 (19.3 to 19.8) |
+| W-shaped | 19.6 (19.4 to 19.9) | 21.6 (21.3 to 21.8) | 17.6 (17.3 to 17.8) |
+| Full path | 17.5 (17.3 to 17.7) | 21.6 (21.4 to 21.9) | 20.5 (20.2 to 20.8) |
+| Markov removal | 20.1 (20.0 to 20.1) | 28.4 (28.3 to 28.5) | 25.4 (25.3 to 25.5) |
+| Shapley | 17.9 (17.8 to 18.1) | **21.2** (21.0 to 21.4) | 18.0 (17.8 to 18.2) |
+| *No model: equal split* | 14.8 (14.7 to 14.8) | 32.9 (32.8 to 32.9) | 26.4 (26.3 to 26.4) |
+
+- No model wins everywhere. Last touch is best in one situation and worst in another.
+- In "Fair test", giving every channel the same share beats all but two of the models.
+- The data-driven Markov model is never among the best here, and it is the worst of the nine in "Search takes the credit".
+- In that situation the best models are close together, so the order at the top means little.
+- In a fourth situation marketing causes no sales at all. The models still credit it with 85.0% of revenue. The other 15.0% had no touch.
+
+These rankings follow from how the situations were built (`src/attribution_lab/synth.py`). They show that the choice matters. They do not show which model fits your business.
+
+```bash
+uv run python -m evals.model_error
+```
+
+### Does the agent get the numbers right?
+
+30 questions with computed answers, one run, model `claude-haiku-5-5` through an OpenAI-compatible endpoint. Graded by exact match, without a judge model.
+
+| Correct | Wrong | No answer | Drafts sent back by the number check |
+|---:|---:|---:|---:|
+| 29 of 30 (95% interval 83% to 99%) | 0 | 1 | 3 |
+
+The one miss said it could not answer although a tool holds the number. The questions were written by the author of the tools, so expect a lower score on real questions. Only one question tests an instruction hidden in a campaign name.
+
+```bash
+uv run python -m evals.agent_eval            # needs the LLM_ settings
+uv run python -m evals.agent_eval --replay   # no key: recomputes the tools and regrades
+```
+
+## Limits
+
+- **Credit is not cause.** No model here shows what would have happened without a channel. That needs an experiment.
+- The number check proves that a number exists in a tool result with the same unit. It does not prove that the sentence around it is right, and it ignores plus and minus signs.
+- The HubSpot connector was written from the 2026-09 API reference and tested on made-up replies. HubSpot records changes of source, so repeated visits from one source are missing. If a deal has several contacts, only the one seen first is used. The property names for traffic sources are not in the API reference and need a check on a real account.
+- One currency per file, and only currencies with two decimals.
+- At most 200,000 rows per file.
+
+The reasons behind the main choices are in [docs/DECISIONS.md](docs/DECISIONS.md).
 
 ## Development
 
-For local development, you can use virtual environments:
-
 ```bash
-# Create virtual environment
-python -m venv venv
-
-# Activate (Windows)
-venv\Scripts\activate
-
-# Activate (Linux/Mac)
-source venv/bin/activate
-
-# Install dependencies
-pip install -r requirements.txt
+uv run ruff check . && uv run ruff format --check . && uv run mypy && uv run pytest
+cd web && npm run lint && npm test && npm run build
 ```
 
-For production deployment, consider:
-- Containerizing the API with Docker
-- Using environment-specific .env files
-- Setting up proper logging and monitoring
-- Implementing health checks and auto-restart
-- Using a process manager like systemd or PM2
+`web/amplify.jsonc` holds the AWS Amplify settings (root directory `web`). It is a static site with no server and no key.
 
-## Support
+## Licence
 
-For issues or questions:
-1. Check the documentation files (README.md, QUICKSTART.md, INSTALLATION.md)
-2. Review logs in `logs/` folder
-3. Check API documentation at `/docs` when server is running
-4. Contact Marketing Operations team
+[MIT](LICENSE)
