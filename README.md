@@ -142,7 +142,7 @@ uv run ruff check . && uv run ruff format --check . && uv run mypy && uv run pyt
 cd web && npm run lint && npm test && npm run build
 ```
 
-`web/amplify.jsonc` holds the AWS Amplify settings (root directory `web`). It is a static site with no server and no key.
+AWS Amplify builds it from `web/` after each change on the main branch (`npm ci`, `npm run build`, output `dist`). It is a static site with no server and no key.
 
 ## Licence
 
