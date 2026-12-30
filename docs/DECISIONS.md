@@ -102,3 +102,9 @@ The price is a trap: filter by one channel and it looks strong. The page says th
 - **n8n workflows.** They called an API server that could not start, because two of its modules were missing.
 - **RAG.** The questions are about numbers in a table. Tools give exact answers and text search does not.
 - **Database, API server and setup guides.** A file and a command do the same job.
+
+## 13. Another model takes over when one is full
+
+The public site runs on free plans, which allow few requests a day and a minute. The server therefore has an ordered list of models. When one is full, down, too slow or refuses a text, the next one gets the same request, and a full model is skipped until it says it has room again. If all are full for only a few seconds, the server waits. If they are full for hours, the visitor reads that today's free requests are used up, and the saved examples still work.
+
+Rejected: a paid plan, because this is a demo without a budget; and a gateway service in between, because the rule is about 60 lines and needs no further account.

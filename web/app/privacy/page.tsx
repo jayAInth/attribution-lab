@@ -14,7 +14,7 @@ export default function Page() {
       <section>
         <h2>When you ask a question</h2>
         <p>Your question and the totals on the page are sent to our server, and from there to an AI service that writes the answer. The totals are the names of up to 20 channels, their credit with each method, the number of sales, people and contacts, the revenue, the warnings on the page, and the filters you set. A filter can contain a channel name, a path or dates. Rows, people, campaigns and sale numbers are not sent. You can see the exact data under “See what is sent” before you ask.</p>
-        <p>This app does not store questions or answers. The AI service is [Owner: AI provider]. Its own rules decide what it keeps.</p>
+        <p>This app does not store questions or answers. The AI service is Groq (USA) or, when its free plan is full, OpenRouter (USA), which passes the text on to the company that runs the model. Its own rules decide what it keeps.</p>
         <p>Channel names come from your file. If you match a column with personal data as the channel, those names would be sent, so check them first. Email addresses in that column are removed.</p>
       </section>
       <section>
@@ -27,7 +27,7 @@ export default function Page() {
       </section>
       <section>
         <h2>Contact</h2>
-        <p>[Owner: contact details]</p>
+        <p>Jayanth Balaji Uppu, <a href="mailto:j.uppu@yahoo.com">j.uppu@yahoo.com</a></p>
       </section>
       <About />
     </div>
