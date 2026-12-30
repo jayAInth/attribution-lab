@@ -1,11 +1,13 @@
 # Attribution lab
 
-Shows which marketing contacts led to a sale under nine attribution models, and how much the answer depends on the model you pick.
+Which channels led to your sales? Drop in a CSV export and see who gets the credit, and how much that depends on the way you count.
 
-![Credit by channel under the last-touch model, with the range across all models and the known true effect](docs/screenshot.png)
+**[Open the app](https://attribution-lab.amplify.app)**. No login. It opens with example data, and your own file stays in your browser.
 
-- **Python library and command line:** exact cents, nine models, strict CSV import, data checks.
-- **Website:** the same calculation in your browser. An uploaded file never leaves it.
+![Dashboard with revenue over time, credit by channel and the paths before a sale](docs/screens/desktop-start.png)
+
+- **Website:** a dashboard with key figures, a chart, channels, paths and single sales. Click a row to filter everything. The line under each channel shows how far its share moves between nine counting methods. It reads most exports (one row per event or one row per sale, German dates and amounts, semicolons) and answers questions about the figures on the page.
+- **Python library and command line:** the same nine models in exact cents, strict CSV import, data checks.
 - **Analyst agent and MCP server:** answer questions with read-only tools. A number that no tool returned is not shown.
 - **HubSpot connector:** read-only. **Not yet tested against a live HubSpot account.**
 
@@ -24,10 +26,12 @@ uv run attribution-lab ask --recorded              # recorded agent answers, mar
 Website (Node 24):
 
 ```bash
-cd web && npm ci && npm run dev                    # http://localhost:4861
+cd web && npm ci && npm run dev                    # http://localhost:4951
 ```
 
-Your own data is one CSV with one row per event:
+Everything except the questions works without settings. For questions, copy `web/.env.example` to `web/.env.local` and fill in the first three lines.
+
+For the command line, your own data is one CSV with one row per event:
 
 ```csv
 contact_id,timestamp,event,channel,deal_id,amount
@@ -75,6 +79,13 @@ flowchart LR
   T --> P[MCP server]
 ```
 
+On the website, all calculation runs in a background worker in the browser. A filter picks sales, and then every method is calculated again on those. The server is only used for questions. It gets the totals on the page and the filters, never rows, people or sale numbers:
+
+1. A language model picks which figures it needs, from six read-only queries.
+2. Code reads those figures from the totals.
+3. The model writes sentences with placeholders such as `[[f3]]` instead of numbers.
+4. Code checks that every figure stands next to its own channel and method, that there is no other number, and that no sentence claims a cause. One retry, then the page shows the figures without sentences.
+
 Each model turns a journey into whole-number weights. One function splits the cents, so credit always adds up to revenue. Python and TypeScript have to give the same cents on the same files in `fixtures/golden`.
 
 ## Results
@@ -110,7 +121,9 @@ These rankings follow from how the situations were built (`src/attribution_lab/s
 uv run python -m evals.model_error
 ```
 
-### Does the agent get the numbers right?
+### Does the command line agent get the numbers right?
+
+This was measured on the Python agent, before the check for the right channel was added to it. It does not describe the website, which works differently.
 
 30 questions with computed answers, one run, model `claude-haiku-5-5` through an OpenAI-compatible endpoint. Graded by exact match, without a judge model.
 
@@ -128,7 +141,10 @@ uv run python -m evals.agent_eval --replay   # no key: recomputes the tools and 
 ## Limits
 
 - **Credit is not cause.** No model here shows what would have happened without a channel. That needs an experiment.
-- The number check proves that a number exists in a tool result with the same unit. It does not prove that the sentence around it is right, and it ignores plus and minus signs.
+- A filter on a channel keeps only sales with that channel, so its share goes up. The page says so. Use filters to look closer, not to compare channels.
+- The website checks that each figure stands with its own channel and method. It does not check words such as "most". The Python agent has a simpler check: it works per sentence and ignores plus and minus signs.
+- The live website was tried with only eight questions on synthetic data. Five were answered and three were correctly declined. In three of the five the first draft was refused and written again. That is a smoke test, not a measurement.
+- A report with several sales per row, such as a path report from an analytics tool, gives the right shares but the wrong number of sales. The page says so when it recognises one.
 - The HubSpot connector was written from the 2026-09 API reference and tested on made-up replies. HubSpot records changes of source, so repeated visits from one source are missing. If a deal has several contacts, only the one seen first is used. The property names for traffic sources are not in the API reference and need a check on a real account.
 - One currency per file, and only currencies with two decimals.
 - At most 200,000 rows per file.
@@ -139,10 +155,14 @@ The reasons behind the main choices are in [docs/DECISIONS.md](docs/DECISIONS.md
 
 ```bash
 uv run ruff check . && uv run ruff format --check . && uv run mypy && uv run pytest
-cd web && npm run lint && npm test && npm run build
+cd web && npm run lint && npm run typecheck && npm test && npm run build && npm run test:e2e
 ```
 
-AWS Amplify builds it from `web/` after each change on the main branch (`npm ci`, `npm run build`, output `dist`). It is a static site with no server and no key.
+The browser tests use a local stand-in for the AI service. If the data files shared with Python change, copy them to `web/data/` again. A test fails until you do.
+
+### Hosting
+
+The site is a Next.js app in `web/` with two server routes, `/api/ask` and `/api/live`. It needs a host that runs Node, not static hosting. Settings are explained in [`web/.env.example`](web/.env.example). On a public server, questions stay off until there is a key, a `LIVE_SECRET` and a DynamoDB table for the daily limits (10 questions per visitor, 150 in total by default). Everything else works without them.
 
 ## Licence
 

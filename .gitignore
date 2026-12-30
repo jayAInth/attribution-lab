@@ -13,6 +13,13 @@ build/
 !.env.example
 .DS_Store
 node_modules/
-web/dist/
 *.tsbuildinfo
 .llm_cache/
+.next/
+next-env.d.ts
+test-results/
+playwright-report/
+.vitest/
+web/test/real/results.json
+
+.amplify/

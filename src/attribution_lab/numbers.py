@@ -1,7 +1,7 @@
 """Find every number in an answer and check that a tool really returned it.
 
-The check compares value and unit: 23.4% does not match 23.4 points or 23.4 EUR. It cannot
-tell whether a correct number is attached to the wrong channel; the evaluation measures that.
+`unsupported` compares value and unit: 23.4% does not match 23.4 points or 23.4 EUR.
+`misplaced` then looks for a real number in a sentence that names only other channels.
 """
 
 from __future__ import annotations
@@ -156,3 +156,63 @@ def unsupported(answer: str, tool_outputs: Iterable[dict[str, Any]]) -> list[str
     text = _QUOTED.sub(lambda m: " " if m[1] in labels else m[1], answer)
     text = _LIST_MARKER.sub("", text)
     return [n.text for n in extract(text) if n.key not in numbers]
+
+
+_SENTENCE = re.compile(r"(?<=[.!?])\s+|\n+")
+
+
+def _rows(value: Any) -> Iterable[dict[str, Any]]:
+    """Every object that belongs to one channel, at any depth."""
+    if isinstance(value, dict):
+        if isinstance(value.get("channel"), str):
+            yield value
+        for inner in value.values():
+            yield from _rows(inner)
+    elif isinstance(value, list):
+        for inner in value:
+            yield from _rows(inner)
+
+
+def misplaced(answer: str, tool_outputs: Iterable[dict[str, Any]]) -> list[str]:
+    """Numbers that belong to one channel but stand in a sentence that names only others.
+
+    A sentence may go on about the channel of the one before ("That is 15.0% of ..."), so that
+    channel counts too. Two numbers swapped inside one sentence still pass.
+    """
+    owners: dict[tuple[Decimal, str], set[str]] = {}
+    shared: set[tuple[Decimal, str]] = set()
+    channels: set[str] = set()
+    for output in tool_outputs:
+        for row in _rows(output):
+            channels.add(row["channel"])
+            own: set[tuple[Decimal, str]] = set()
+            _walk(row, "", own, set())
+            for key in own:
+                owners.setdefault(key, set()).add(row["channel"])
+        # Totals and counts belong to no channel and may stand anywhere.
+        if "channel" not in output:
+            _walk(
+                {k: v for k, v in output.items() if not isinstance(v, (list, dict))},
+                "",
+                shared,
+                set(),
+            )
+    found = []
+    before: set[str] = set()
+    for sentence in _SENTENCE.split(answer):
+        plain = sentence.lower().replace("_", " ")
+        named = {
+            c
+            for c in channels
+            if re.search(rf"\b{re.escape(c.lower().replace('_', ' '))}\b", plain)
+        }
+        about = named | before
+        before = named or before
+        if not named:
+            continue
+        bare = _QUOTED.sub(" ", sentence)
+        for number in extract(bare):
+            of = owners.get(number.key)
+            if number.unit and of and number.key not in shared and not of & about:
+                found.append(f"{number.text} belongs to {', '.join(sorted(of))}")
+    return found

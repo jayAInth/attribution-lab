@@ -1,0 +1,113 @@
+Deal ID,Close date,Amount,Channel path
+D-00002,2026-06-11,573.75,Paid social > Paid social > Display > Paid social
+D-00003,2026-01-21,1677.53,Webinar
+D-00004,2026-03-25,866.26,Webinar > Organic search > Organic search > Paid social > Display
+D-00009,2026-02-20,2942.97,Paid social > Display
+D-00015,2026-03-01,1184.41,Email > Paid search
+D-00018,2026-05-15,1986.91,Display > Email > Paid search > Paid social > Organic search > Paid search > Organic search
+D-00022,2026-02-27,2444.40,Paid social > Organic search > Email
+D-00026,2026-04-07,3053.99,Paid social
+D-00035,2026-04-27,1053.79,Email > Webinar
+D-00040,2026-04-05,1413.19,Email > Paid social
+D-00041,2026-04-05,1840.61,Webinar > Email > Paid social > Paid social
+D-00046,2026-04-18,660.38,Paid social > Organic search > Display
+D-00053,2026-04-05,724.75,Paid social > Display
+D-00054,2026-02-24,4621.90,Paid social > Paid search
+D-00062,2026-03-15,2216.46,Paid social
+D-00067,2026-03-27,772.06,Email > Email > Webinar
+D-00068,2026-04-04,964.30,Organic search > Display > Email > Paid search > Paid search
+D-00069,2026-02-27,1494.06,Display > Display > Paid social > Display
+D-00071,2026-04-17,1138.08,Paid social > Display > Paid social > Email
+D-00076,2026-02-12,677.21,Paid social
+D-00077,2026-04-27,1890.96,Email > Display > Webinar > Organic search > Paid search
+D-00082,2026-01-30,890.16,Webinar > Paid social > Paid social
+D-00084,2026-04-28,1690.72,Organic search > Display > Paid social
+D-00085,2026-01-21,328.40,Paid social > Webinar
+D-00087,2026-03-14,2066.30,Webinar > Display
+D-00095,2026-05-08,1975.56,Paid social > Display > Paid social
+D-00096,2026-02-28,1164.61,Email > Display > Webinar > Email
+D-00097,2026-02-16,1058.03,Webinar
+D-00111,2026-03-19,531.13,Paid social > Webinar
+D-00112,2026-02-17,884.88,Email > Email > Paid search > Paid search > Organic search
+D-00124,2026-05-01,1288.94,Email > Display > Organic search > Paid search
+D-00126,2026-04-18,459.72,Paid social > Display > Display > Email > Paid search > Paid search
+D-00130,2026-05-02,1488.69,Display > Paid search > Email > Email
+D-00131,2026-04-19,877.50,Email > Email > Display > Display > Paid social
+D-00133,2026-04-15,681.02,Email
+D-00136,2026-04-21,876.76,Paid social
+D-00139,2026-05-17,3483.88,Paid social > Paid social > Paid social > Webinar > Display > Email > Organic search > Paid search
+D-00142,2026-02-14,1187.21,Paid social
+D-00145,2026-05-12,1407.50,Email > Webinar
+D-00152,2026-03-23,2171.94,Paid social > Display > Display
+D-00162,2026-03-25,1642.53,Display > Paid social > Paid search
+D-00164,2026-01-16,1293.17,Paid social
+D-00165,2026-02-16,978.55,Webinar
+D-00166,2026-04-09,1781.38,Email > Display
+D-00169,2026-03-05,3508.80,Webinar > Paid social > Paid social > Paid social
+D-00175,2026-05-09,354.16,Display > Email > Paid search > Paid social > Webinar
+D-00176,2026-04-13,2044.55,Display > Display > Paid social
+D-00180,2026-05-24,755.71,Paid social > Display > Paid search > Organic search > Paid search
+D-00187,2026-05-07,1726.88,Display > Paid social > Display
+D-00190,2026-06-24,676.88,Email > Paid search > Display > Organic search > Paid search
+D-00192,2026-06-23,2614.50,Email > Paid search > Paid social > Display > Organic search > Organic search > Paid search
+D-00193,2026-02-22,1428.08,Paid social
+D-00195,2026-04-08,1560.99,Paid social > Email > Paid social > Email
+D-00196,2026-03-20,1010.12,Webinar > Display > Paid social > Paid search
+D-00197,2026-04-04,3115.07,Display > Email
+D-00210,2026-03-22,1796.84,Display > Paid social > Email
+D-00212,2026-06-14,1150.31,Display > Display > Email
+D-00217,2026-05-29,1678.06,Email > Organic search > Paid search
+D-00225,2026-05-10,1146.75,Webinar
+D-00229,2026-05-18,3047.75,Paid social
+D-00233,2026-03-15,1379.63,Email > Paid social > Display > Email > Paid social
+D-00236,2026-04-22,1730.28,Organic search > Display > Webinar > Paid social > Paid search
+D-00243,2026-03-01,1004.92,Email > Webinar
+D-00246,2026-04-24,615.62,Paid social > Paid search > Paid social
+D-00247,2026-03-08,943.95,Paid social
+D-00248,2026-04-22,1441.98,Paid social > Display > Paid social > Paid search
+D-00249,2026-02-21,2211.23,Email > Display > Paid social
+D-00251,2026-05-18,1969.62,Paid social > Organic search > Display > Paid search > Paid search
+D-00253,2026-04-08,1330.49,Paid search > Paid social > Paid search > Email > Organic search
+D-00256,2026-02-15,1797.54,Display
+D-00265,2026-04-14,1940.69,Display > Paid social > Display > Paid search
+D-00271,2026-02-10,261.56,Paid social
+D-00278,2026-02-14,1018.75,Paid social > Webinar
+D-00280,2026-03-22,956.29,Paid social > Webinar > Webinar > Email > Email > Organic search
+D-00284,2026-04-19,1800.13,Email > Display > Webinar > Display
+D-00289,2026-06-07,2187.65,Webinar > Paid social > Display > Paid search > Paid search
+D-00291,2026-06-11,1924.23,Display > Organic search > Email
+D-00293,2026-02-19,920.91,Display > Email > Email > Paid social > Paid social
+D-00296,2026-03-25,1142.45,Display > Display > Paid search > Paid search > Paid search > Email
+D-00300,2026-04-20,548.87,Paid social > Email > Display > Paid search > Organic search > Display > Paid search
+D-00301,2026-04-03,850.29,Webinar > Paid social
+D-00308,2026-01-25,1200.82,Paid social > Paid social
+D-00315,2026-04-27,2387.94,Paid social > Webinar
+D-00316,2026-03-22,781.32,Display > Paid social > Paid social
+D-00319,2026-04-23,667.97,Display > Paid social
+D-00324,2026-05-18,2492.04,Paid social > Display > Paid search > Paid search > Organic search
+D-00330,2026-05-03,479.90,Display > Paid social
+D-00339,2026-04-24,1618.46,Paid social > Display > Paid social > Display > Email > Email
+D-00340,2026-03-18,1589.61,Display > Display > Paid social
+D-00346,2026-04-19,1420.44,Paid social > Display
+D-00354,2026-01-31,609.42,Email > Webinar
+D-00357,2026-03-29,506.63,Paid social
+D-00361,2026-02-03,1153.38,Webinar > Email > Paid search
+D-00362,2026-02-23,2745.29,Paid social > Paid search > Organic search > Organic search > Display
+D-00363,2026-05-24,1259.99,Webinar > Email > Display > Email > Email > Paid social > Display > Paid search > Organic search > Paid social
+D-00366,2026-04-02,658.01,Paid social > Display
+D-00370,2026-02-27,835.00,Webinar > Display > Display > Email > Organic search > Paid social
+D-00379,2026-01-29,1295.47,Display > Display
+D-00381,2026-05-31,4068.79,Display > Paid search > Paid search > Paid social
+D-00382,2026-04-11,310.36,Webinar
+D-00384,2026-02-16,1558.35,Paid social > Paid social > Paid social
+D-00388,2026-05-20,591.04,Paid social > Display > Display
+D-00395,2026-04-14,971.76,Display > Webinar
+D-00396,2026-02-09,868.79,Webinar
+D-00403,2026-04-28,1393.08,Paid social > Webinar > Display > Paid social
+D-00410,2026-04-21,1749.93,Paid social > Organic search > Display > Paid search > Paid search
+D-00419,2026-01-31,1433.16,Paid social > Webinar
+D-00420,2026-04-11,1441.29,Display > Organic search > Email
+D-00433,2026-02-03,711.78,Paid social > Display
+D-00434,2026-04-07,1484.94,Webinar > Paid social > Organic search
+D-00444,2026-04-05,1081.92,Display > Email > Paid social > Paid search > Display > Organic search > Display > Paid social > Paid search
+D-00447,2026-03-29,751.61,Paid social > Paid social

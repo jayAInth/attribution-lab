@@ -9,6 +9,16 @@
    "utm_space": 307,
    "channel_derived": 61
   },
+  "findings": {
+   "deals_without_touch": 19,
+   "single_touch": 19,
+   "no_lead_date": 78,
+   "no_opportunity_date": 44,
+   "paid_without_campaign": 57,
+   "unknown_channel": 27,
+   "medium_is_source": 114,
+   "few_sales": 92
+  },
   "models": {
    "first_touch": {
     "email": 6122437,
@@ -130,6 +140,16 @@
    "utm_space": 307,
    "channel_derived": 61
   },
+  "findings": {
+   "deals_without_touch": 84,
+   "single_touch": 35,
+   "no_lead_date": 46,
+   "no_opportunity_date": 46,
+   "paid_without_campaign": 57,
+   "unknown_channel": 27,
+   "medium_is_source": 114,
+   "few_sales": 37
+  },
   "models": {
    "first_touch": {
     "email": 852929,
@@ -238,6 +258,12 @@
   "deals": 330,
   "net_cents": 42202950,
   "notices": {},
+  "findings": {
+   "deals_without_touch": 5,
+   "single_touch": 56,
+   "no_lead_date": 27,
+   "no_opportunity_date": 30
+  },
   "models": {
    "first_touch": {
     "display": 8856217,
@@ -328,6 +354,12 @@
   "deals": 330,
   "net_cents": 42202950,
   "notices": {},
+  "findings": {
+   "deals_without_touch": 18,
+   "single_touch": 122,
+   "no_lead_date": 123,
+   "no_opportunity_date": 82
+  },
   "models": {
    "first_touch": {
     "display": 5168686,
@@ -418,6 +450,12 @@
   "deals": 400,
   "net_cents": 51216411,
   "notices": {},
+  "findings": {
+   "deals_without_touch": 22,
+   "single_touch": 83,
+   "no_lead_date": 36,
+   "no_opportunity_date": 35
+  },
   "models": {
    "first_touch": {
     "display": 13993073,
@@ -508,6 +546,12 @@
   "deals": 400,
   "net_cents": 51216411,
   "notices": {},
+  "findings": {
+   "deals_without_touch": 69,
+   "single_touch": 142,
+   "no_lead_date": 124,
+   "no_opportunity_date": 81
+  },
   "models": {
    "first_touch": {
     "display": 8970197,
@@ -598,6 +642,12 @@
   "deals": 317,
   "net_cents": 41218356,
   "notices": {},
+  "findings": {
+   "deals_without_touch": 6,
+   "single_touch": 45,
+   "no_lead_date": 31,
+   "no_opportunity_date": 45
+  },
   "models": {
    "first_touch": {
     "display": 3238254,
@@ -688,6 +738,12 @@
   "deals": 317,
   "net_cents": 41218356,
   "notices": {},
+  "findings": {
+   "deals_without_touch": 89,
+   "single_touch": 110,
+   "no_lead_date": 95,
+   "no_opportunity_date": 59
+  },
   "models": {
    "first_touch": {
     "display": 3847253,
@@ -778,6 +834,12 @@
   "deals": 186,
   "net_cents": 23675925,
   "notices": {},
+  "findings": {
+   "deals_without_touch": 25,
+   "single_touch": 33,
+   "no_lead_date": 21,
+   "no_opportunity_date": 18
+  },
   "models": {
    "first_touch": {
     "display": 4936954,
@@ -868,6 +930,12 @@
   "deals": 186,
   "net_cents": 23675925,
   "notices": {},
+  "findings": {
+   "deals_without_touch": 56,
+   "single_touch": 68,
+   "no_lead_date": 64,
+   "no_opportunity_date": 41
+  },
   "models": {
    "first_touch": {
     "display": 4795757,

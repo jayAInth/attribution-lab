@@ -1,4 +1,4 @@
-"""The same files are tested by web/src/lib/golden.test.ts."""
+"""The same files are tested by web/test/golden.test.ts."""
 
 import json
 from pathlib import Path

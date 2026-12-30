@@ -1,0 +1,399 @@
+{
+ "description": "Synthetic data. Error in percentage points of credit on the wrong channel.",
+ "contacts_per_data_set": 2000,
+ "data_sets_per_scenario": 200,
+ "lookback_days": 90,
+ "scenarios": {
+  "balanced": {
+   "title": "Fair test",
+   "story": "Channels reach everyone equally. Some work better than others.",
+   "revenue_credited_to_marketing_percent": 98.7,
+   "revenue_caused_by_marketing_percent": 90.7,
+   "models": {
+    "first_touch": {
+     "mean_error": 24.59,
+     "ci95": [
+      24.2,
+      24.99
+     ],
+     "p5_p95": [
+      20.14,
+      29.42
+     ],
+     "times_best": 0
+    },
+    "last_touch": {
+     "mean_error": 10.77,
+     "ci95": [
+      10.45,
+      11.12
+     ],
+     "p5_p95": [
+      7.16,
+      14.6
+     ],
+     "times_best": 193
+    },
+    "linear": {
+     "mean_error": 19.0,
+     "ci95": [
+      18.82,
+      19.21
+     ],
+     "p5_p95": [
+      16.52,
+      21.41
+     ],
+     "times_best": 0
+    },
+    "time_decay": {
+     "mean_error": 14.16,
+     "ci95": [
+      13.93,
+      14.39
+     ],
+     "p5_p95": [
+      11.89,
+      16.93
+     ],
+     "times_best": 7
+    },
+    "position_based": {
+     "mean_error": 17.85,
+     "ci95": [
+      17.65,
+      18.08
+     ],
+     "p5_p95": [
+      15.26,
+      20.36
+     ],
+     "times_best": 0
+    },
+    "w_shaped": {
+     "mean_error": 19.63,
+     "ci95": [
+      19.39,
+      19.88
+     ],
+     "p5_p95": [
+      16.56,
+      22.64
+     ],
+     "times_best": 0
+    },
+    "full_path": {
+     "mean_error": 17.5,
+     "ci95": [
+      17.29,
+      17.74
+     ],
+     "p5_p95": [
+      14.96,
+      20.11
+     ],
+     "times_best": 0
+    },
+    "markov": {
+     "mean_error": 20.07,
+     "ci95": [
+      19.99,
+      20.14
+     ],
+     "p5_p95": [
+      19.12,
+      21.11
+     ],
+     "times_best": 0
+    },
+    "shapley": {
+     "mean_error": 17.95,
+     "ci95": [
+      17.76,
+      18.15
+     ],
+     "p5_p95": [
+      15.54,
+      20.27
+     ],
+     "times_best": 0
+    },
+    "equal_split": {
+     "mean_error": 14.78,
+     "ci95": [
+      14.7,
+      14.85
+     ],
+     "p5_p95": [
+      14.01,
+      15.79
+     ],
+     "times_best": 0
+    }
+   }
+  },
+  "harvest": {
+   "title": "Search takes the credit",
+   "story": "People who already want to buy search for the brand just before they do. Paid search is always there but causes very little. Webinars and social do the work earlier.",
+   "revenue_credited_to_marketing_percent": 95.0,
+   "revenue_caused_by_marketing_percent": 54.4,
+   "models": {
+    "first_touch": {
+     "mean_error": 24.82,
+     "ci95": [
+      24.48,
+      25.17
+     ],
+     "p5_p95": [
+      20.58,
+      28.68
+     ],
+     "times_best": 5
+    },
+    "last_touch": {
+     "mean_error": 22.93,
+     "ci95": [
+      22.59,
+      23.29
+     ],
+     "p5_p95": [
+      18.72,
+      26.9
+     ],
+     "times_best": 29
+    },
+    "linear": {
+     "mean_error": 21.69,
+     "ci95": [
+      21.47,
+      21.91
+     ],
+     "p5_p95": [
+      18.96,
+      24.29
+     ],
+     "times_best": 2
+    },
+    "time_decay": {
+     "mean_error": 23.32,
+     "ci95": [
+      23.06,
+      23.57
+     ],
+     "p5_p95": [
+      20.05,
+      26.19
+     ],
+     "times_best": 0
+    },
+    "position_based": {
+     "mean_error": 21.39,
+     "ci95": [
+      21.16,
+      21.65
+     ],
+     "p5_p95": [
+      18.53,
+      24.17
+     ],
+     "times_best": 41
+    },
+    "w_shaped": {
+     "mean_error": 21.55,
+     "ci95": [
+      21.3,
+      21.82
+     ],
+     "p5_p95": [
+      18.52,
+      24.51
+     ],
+     "times_best": 41
+    },
+    "full_path": {
+     "mean_error": 21.6,
+     "ci95": [
+      21.36,
+      21.88
+     ],
+     "p5_p95": [
+      18.56,
+      24.36
+     ],
+     "times_best": 11
+    },
+    "markov": {
+     "mean_error": 28.37,
+     "ci95": [
+      28.27,
+      28.48
+     ],
+     "p5_p95": [
+      27.03,
+      29.62
+     ],
+     "times_best": 0
+    },
+    "shapley": {
+     "mean_error": 21.22,
+     "ci95": [
+      21.0,
+      21.44
+     ],
+     "p5_p95": [
+      18.52,
+      23.63
+     ],
+     "times_best": 71
+    },
+    "equal_split": {
+     "mean_error": 32.86,
+     "ci95": [
+      32.79,
+      32.94
+     ],
+     "p5_p95": [
+      32.01,
+      33.77
+     ],
+     "times_best": 0
+    }
+   }
+  },
+  "slow": {
+   "title": "Slow decisions",
+   "story": "Early channels start the decision, but the purchase follows about 25 days later. Reminder emails fill the gap.",
+   "revenue_credited_to_marketing_percent": 98.6,
+   "revenue_caused_by_marketing_percent": 90.4,
+   "models": {
+    "first_touch": {
+     "mean_error": 15.33,
+     "ci95": [
+      14.98,
+      15.68
+     ],
+     "p5_p95": [
+      11.18,
+      19.05
+     ],
+     "times_best": 157
+    },
+    "last_touch": {
+     "mean_error": 34.93,
+     "ci95": [
+      34.5,
+      35.32
+     ],
+     "p5_p95": [
+      30.3,
+      40.12
+     ],
+     "times_best": 0
+    },
+    "linear": {
+     "mean_error": 19.04,
+     "ci95": [
+      18.8,
+      19.27
+     ],
+     "p5_p95": [
+      15.92,
+      21.65
+     ],
+     "times_best": 0
+    },
+    "time_decay": {
+     "mean_error": 29.86,
+     "ci95": [
+      29.53,
+      30.18
+     ],
+     "p5_p95": [
+      26.07,
+      33.52
+     ],
+     "times_best": 0
+    },
+    "position_based": {
+     "mean_error": 19.53,
+     "ci95": [
+      19.28,
+      19.78
+     ],
+     "p5_p95": [
+      16.5,
+      22.57
+     ],
+     "times_best": 0
+    },
+    "w_shaped": {
+     "mean_error": 17.57,
+     "ci95": [
+      17.26,
+      17.84
+     ],
+     "p5_p95": [
+      13.67,
+      20.87
+     ],
+     "times_best": 30
+    },
+    "full_path": {
+     "mean_error": 20.51,
+     "ci95": [
+      20.24,
+      20.77
+     ],
+     "p5_p95": [
+      17.31,
+      23.58
+     ],
+     "times_best": 0
+    },
+    "markov": {
+     "mean_error": 25.39,
+     "ci95": [
+      25.29,
+      25.49
+     ],
+     "p5_p95": [
+      24.11,
+      26.56
+     ],
+     "times_best": 0
+    },
+    "shapley": {
+     "mean_error": 17.99,
+     "ci95": [
+      17.75,
+      18.21
+     ],
+     "p5_p95": [
+      15.16,
+      20.62
+     ],
+     "times_best": 13
+    },
+    "equal_split": {
+     "mean_error": 26.36,
+     "ci95": [
+      26.29,
+      26.42
+     ],
+     "p5_p95": [
+      25.63,
+      27.04
+     ],
+     "times_best": 0
+    }
+   }
+  },
+  "no_effect": {
+   "title": "Marketing does nothing",
+   "story": "No channel causes any sale. Everyone who buys would have bought anyway.",
+   "revenue_credited_to_marketing_percent": 85.0,
+   "revenue_caused_by_marketing_percent": 0.0,
+   "models": {}
+  }
+ }
+}

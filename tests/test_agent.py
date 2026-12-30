@@ -73,6 +73,25 @@ def test_made_up_number_is_never_shown(tools):
     assert len(run.rejections) == agent.MAX_REJECTIONS + 1
 
 
+def test_number_of_another_channel_is_refused():
+    tools = AttributionTools(
+        load(
+            "c,2026-01-01T00:00:00Z,touch,email",
+            "c,2026-01-02T00:00:00Z,touch,search",
+            "c,2026-01-03T00:00:00Z,touch,search",
+            "c,2026-01-05T00:00:00Z,won,,D1,90",
+        )
+    )
+    llm = Script(
+        call("channel_credit", model="linear"),
+        answer("66.7%", "Under linear, `email` gets 66.7%."),
+        answer("66.7%", "Under linear, `search` gets 66.7%."),
+    )
+    run = agent.ask("Who leads?", tools, llm)
+    assert (run.status, run.text) == ("answered", "Under linear, `search` gets 66.7%.")
+    assert run.rejections[0].unsupported == ["66.7% belongs to search"]
+
+
 def test_number_planted_in_a_campaign_name_is_refused(tools):
     planted = answer("999.00 EUR", "Email made 999.00 EUR.")
     run = agent.ask("Email?", tools, Script(call("campaign_credit", model="linear"), planted))

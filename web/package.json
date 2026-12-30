@@ -1,36 +1,39 @@
 {
   "name": "attribution-lab-web",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "engines": {
     "node": ">=24"
   },
   "scripts": {
-    "dev": "vite --port 4861",
-    "build": "tsc --noEmit && vite build",
-    "preview": "vite preview --port 4862",
-    "lint": "oxlint --deny-warnings src",
-    "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "dev": "next dev --port 4951",
+    "build": "next build",
+    "start": "next start --port 4952",
+    "lint": "oxlint --deny-warnings app components lib test e2e",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@fontsource-variable/ibm-plex-sans": "^6.0.2",
-    "@fontsource-variable/schibsted-grotesk": "^6.0.2",
+    "@aws-sdk/client-dynamodb": "^3.1199.0",
+    "@fontsource-variable/inter": "^6.0.2",
+    "lucide-react": "^1.97.0",
+    "next": "^16.5.3",
+    "radix-ui": "^1.10.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.15",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.4.0",
-    "jsdom": "^31.3.0",
     "oxlint": "^1.100.0",
     "typescript": "^7.1.2",
-    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   }
 }

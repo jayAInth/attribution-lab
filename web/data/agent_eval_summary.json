@@ -1,0 +1,20 @@
+{
+ "model": "claude-haiku-5-5",
+ "date": "2026-12-30",
+ "data": "synthetic, scenario harvest, seed 7",
+ "summary": {
+  "questions": 30,
+  "correct": 29,
+  "wrong": 0,
+  "no_answer": 1,
+  "correct_ci95_percent": [
+   83.3,
+   99.4
+  ],
+  "answers_rejected_by_number_check": 3,
+  "shown_answers_with_unsupported_number": 0,
+  "model_calls": 66,
+  "input_tokens": 191546,
+  "output_tokens": 30565
+ }
+}

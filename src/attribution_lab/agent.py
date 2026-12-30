@@ -14,7 +14,7 @@ from opentelemetry import trace
 from pydantic import BaseModel, ConfigDict, ValidationError, validate_call
 
 from .llm import ChatModel
-from .numbers import unsupported
+from .numbers import misplaced, unsupported
 from .tools import AttributionTools, ModelId, ToolFailure
 
 MAX_STEPS = 8
@@ -218,6 +218,7 @@ def ask(
 
             outputs = [c.output for c in run.calls if c.output is not None]
             bad = unsupported(f"{step.headline}\n{step.text}", outputs)
+            bad += misplaced(step.text, outputs)
             if not bad and step.action == "answer" and not outputs:
                 bad = ["(no tool was used)"]
             if not bad and step.action == "answer" and not (step.headline and step.text):
@@ -233,7 +234,8 @@ def ask(
             messages.append(
                 {
                     "role": "user",
-                    "content": "Rejected. These are not in any tool result: "
+                    "content": "Rejected. These are not in any tool result, or stand with the wrong"
+                    " channel: "
                     + ", ".join(bad)
                     + ". Copy numbers with their units, call another tool, or leave them out.",
                 }

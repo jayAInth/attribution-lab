@@ -1,6 +1,6 @@
 import pytest
 
-from attribution_lab.numbers import unsupported
+from attribution_lab.numbers import misplaced, unsupported
 
 OUTPUT = {
     "model": "linear",
@@ -76,3 +76,19 @@ def test_backticks_do_not_hide_a_made_up_number():
 
 def test_nothing_is_supported_without_tools():
     assert unsupported("5 deals", []) == ["5"]
+
+
+@pytest.mark.parametrize(
+    ("text", "bad"),
+    [
+        ("`email` gets 31.3% with linear.", ["31.3% belongs to paid_social"]),
+        ("Paid social gets 69,000.00 EUR.", ["69,000.00 EUR belongs to email"]),
+        ("`email` gets 13.8% and `paid_social` gets 31.3%.", []),
+        ("`email` gets 69,000.00 EUR. That is 13.8%, behind `paid_social`.", []),
+        ("`email` is part of 512,164.11 EUR in total.", []),
+        ("The highest share is 31.3%.", []),
+    ],
+)
+def test_number_of_another_channel(text, bad):
+    assert unsupported(text, [OUTPUT]) == []
+    assert misplaced(text, [OUTPUT]) == bad
