@@ -1,0 +1,955 @@
+[
+ {
+  "file": "fixtures/golden/messy.csv",
+  "lookback_days": 90,
+  "deals": 130,
+  "net_cents": 55913548,
+  "notices": {
+   "utm_upper_case": 221,
+   "utm_space": 307,
+   "channel_derived": 61
+  },
+  "models": {
+   "first_touch": {
+    "email": 6122437,
+    "größe": 6953510,
+    "organic_search": 1866972,
+    "paid_search": 12756424,
+    "paid_social": 0,
+    "unknown": 1381553,
+    "webinar": 3116642,
+    "ａ": 7275061,
+    "😀x": 7883172,
+    "(no touch found)": 8557777
+   },
+   "last_touch": {
+    "email": 5433651,
+    "größe": 7477546,
+    "organic_search": 527468,
+    "paid_search": 14439912,
+    "paid_social": 0,
+    "unknown": 1125214,
+    "webinar": 6647470,
+    "ａ": 5751198,
+    "😀x": 5953312,
+    "(no touch found)": 8557777
+   },
+   "linear": {
+    "email": 5562611,
+    "größe": 7432536,
+    "organic_search": 825777,
+    "paid_search": 14595755,
+    "paid_social": 77589,
+    "unknown": 1521870,
+    "webinar": 3924574,
+    "ａ": 7338765,
+    "😀x": 6076294,
+    "(no touch found)": 8557777
+   },
+   "time_decay": {
+    "email": 4584652,
+    "größe": 7611602,
+    "organic_search": 611237,
+    "paid_search": 14696094,
+    "paid_social": 58611,
+    "unknown": 1249335,
+    "webinar": 5344627,
+    "ａ": 7592828,
+    "😀x": 5606785,
+    "(no touch found)": 8557777
+   },
+   "position_based": {
+    "email": 5737730,
+    "größe": 7362691,
+    "organic_search": 1040424,
+    "paid_search": 13981555,
+    "paid_social": 24486,
+    "unknown": 1314660,
+    "webinar": 4592048,
+    "ａ": 6761769,
+    "😀x": 6540408,
+    "(no touch found)": 8557777
+   },
+   "w_shaped": {
+    "email": 5376979,
+    "größe": 7013520,
+    "organic_search": 1227191,
+    "paid_search": 13188044,
+    "paid_social": 13129,
+    "unknown": 1867402,
+    "webinar": 3100523,
+    "ａ": 7332349,
+    "😀x": 8236634,
+    "(no touch found)": 8557777
+   },
+   "full_path": {
+    "email": 5759788,
+    "größe": 7211370,
+    "organic_search": 894979,
+    "paid_search": 13712196,
+    "paid_social": 17065,
+    "unknown": 1654048,
+    "webinar": 4049250,
+    "ａ": 6739397,
+    "😀x": 7317678,
+    "(no touch found)": 8557777
+   },
+   "markov": {
+    "email": 5917825,
+    "größe": 6421675,
+    "organic_search": 1313853,
+    "paid_search": 10639596,
+    "paid_social": 230076,
+    "unknown": 3422048,
+    "webinar": 5285247,
+    "ａ": 7462835,
+    "😀x": 6662616,
+    "(no touch found)": 8557777
+   },
+   "shapley": {
+    "email": 5627217,
+    "größe": 7625094,
+    "organic_search": 893529,
+    "paid_search": 13087650,
+    "paid_social": 94920,
+    "unknown": 1906848,
+    "webinar": 4278236,
+    "ａ": 7569277,
+    "😀x": 6273000,
+    "(no touch found)": 8557777
+   }
+  }
+ },
+ {
+  "file": "fixtures/golden/messy.csv",
+  "lookback_days": 14,
+  "deals": 130,
+  "net_cents": 55913548,
+  "notices": {
+   "utm_upper_case": 221,
+   "utm_space": 307,
+   "channel_derived": 61
+  },
+  "models": {
+   "first_touch": {
+    "email": 852929,
+    "größe": 3860047,
+    "organic_search": 131061,
+    "paid_search": 6089260,
+    "unknown": 0,
+    "webinar": 3221795,
+    "ａ": 3017331,
+    "😀x": 1985130,
+    "(no touch found)": 36755995
+   },
+   "last_touch": {
+    "email": 2314771,
+    "größe": 3462726,
+    "organic_search": 0,
+    "paid_search": 5436087,
+    "unknown": 180049,
+    "webinar": 3873955,
+    "ａ": 1754934,
+    "😀x": 2135031,
+    "(no touch found)": 36755995
+   },
+   "linear": {
+    "email": 1583850,
+    "größe": 3661386,
+    "organic_search": 65531,
+    "paid_search": 5762674,
+    "unknown": 90024,
+    "webinar": 3547875,
+    "ａ": 2386133,
+    "😀x": 2060080,
+    "(no touch found)": 36755995
+   },
+   "time_decay": {
+    "email": 1893204,
+    "größe": 3587869,
+    "organic_search": 43029,
+    "paid_search": 5580400,
+    "unknown": 90396,
+    "webinar": 3559318,
+    "ａ": 2308544,
+    "😀x": 2094793,
+    "(no touch found)": 36755995
+   },
+   "position_based": {
+    "email": 1583850,
+    "größe": 3661386,
+    "organic_search": 65531,
+    "paid_search": 5762674,
+    "unknown": 90024,
+    "webinar": 3547875,
+    "ａ": 2386133,
+    "😀x": 2060080,
+    "(no touch found)": 36755995
+   },
+   "w_shaped": {
+    "email": 1218389,
+    "größe": 3760717,
+    "organic_search": 98296,
+    "paid_search": 5925967,
+    "unknown": 45012,
+    "webinar": 3384834,
+    "ａ": 2701733,
+    "😀x": 2022605,
+    "(no touch found)": 36755995
+   },
+   "full_path": {
+    "email": 1583850,
+    "größe": 3661386,
+    "organic_search": 65531,
+    "paid_search": 5762674,
+    "unknown": 90024,
+    "webinar": 3547875,
+    "ａ": 2386133,
+    "😀x": 2060080,
+    "(no touch found)": 36755995
+   },
+   "markov": {
+    "email": 2356214,
+    "größe": 2728824,
+    "organic_search": 176014,
+    "paid_search": 5738768,
+    "unknown": 378046,
+    "webinar": 3114442,
+    "ａ": 2817145,
+    "😀x": 1848100,
+    "(no touch found)": 36755995
+   },
+   "shapley": {
+    "email": 1583850,
+    "größe": 3661386,
+    "organic_search": 65531,
+    "paid_search": 5762674,
+    "unknown": 90024,
+    "webinar": 3547875,
+    "ａ": 2386133,
+    "😀x": 2060080,
+    "(no touch found)": 36755995
+   }
+  }
+ },
+ {
+  "file": "web/public/samples/balanced.csv",
+  "lookback_days": 90,
+  "deals": 330,
+  "net_cents": 42202950,
+  "notices": {},
+  "models": {
+   "first_touch": {
+    "display": 8856217,
+    "email": 8522535,
+    "organic_search": 4945528,
+    "paid_search": 8107323,
+    "paid_social": 7813245,
+    "webinar": 3037216,
+    "(no touch found)": 920886
+   },
+   "last_touch": {
+    "display": 4091792,
+    "email": 4797174,
+    "organic_search": 7319769,
+    "paid_search": 10341999,
+    "paid_social": 8436349,
+    "webinar": 6294981,
+    "(no touch found)": 920886
+   },
+   "linear": {
+    "display": 7307198,
+    "email": 7385703,
+    "organic_search": 6229327,
+    "paid_search": 8885462,
+    "paid_social": 7078379,
+    "webinar": 4395995,
+    "(no touch found)": 920886
+   },
+   "time_decay": {
+    "display": 5777151,
+    "email": 6302514,
+    "organic_search": 6730751,
+    "paid_search": 10049251,
+    "paid_social": 6961643,
+    "webinar": 5460754,
+    "(no touch found)": 920886
+   },
+   "position_based": {
+    "display": 6727648,
+    "email": 6969345,
+    "organic_search": 6191624,
+    "paid_search": 9111801,
+    "paid_social": 7717714,
+    "webinar": 4563932,
+    "(no touch found)": 920886
+   },
+   "w_shaped": {
+    "display": 7440922,
+    "email": 7479162,
+    "organic_search": 5853292,
+    "paid_search": 9086453,
+    "paid_social": 7412931,
+    "webinar": 4009304,
+    "(no touch found)": 920886
+   },
+   "full_path": {
+    "display": 6738975,
+    "email": 6882867,
+    "organic_search": 6257349,
+    "paid_search": 9339296,
+    "paid_social": 7456341,
+    "webinar": 4607236,
+    "(no touch found)": 920886
+   },
+   "markov": {
+    "display": 7745503,
+    "email": 7404923,
+    "organic_search": 6843571,
+    "paid_search": 7605143,
+    "paid_social": 7685376,
+    "webinar": 3997548,
+    "(no touch found)": 920886
+   },
+   "shapley": {
+    "display": 6972755,
+    "email": 7280394,
+    "organic_search": 6650794,
+    "paid_search": 8753776,
+    "paid_social": 7099215,
+    "webinar": 4525130,
+    "(no touch found)": 920886
+   }
+  }
+ },
+ {
+  "file": "web/public/samples/balanced.csv",
+  "lookback_days": 14,
+  "deals": 330,
+  "net_cents": 42202950,
+  "notices": {},
+  "models": {
+   "first_touch": {
+    "display": 5168686,
+    "email": 8095182,
+    "organic_search": 5219521,
+    "paid_search": 10216362,
+    "paid_social": 5695742,
+    "webinar": 4810811,
+    "(no touch found)": 2996646
+   },
+   "last_touch": {
+    "display": 3752582,
+    "email": 4720192,
+    "organic_search": 6940256,
+    "paid_search": 10249125,
+    "paid_social": 7761674,
+    "webinar": 5782475,
+    "(no touch found)": 2996646
+   },
+   "linear": {
+    "display": 4833887,
+    "email": 6246704,
+    "organic_search": 6418958,
+    "paid_search": 10082659,
+    "paid_social": 6237567,
+    "webinar": 5386529,
+    "(no touch found)": 2996646
+   },
+   "time_decay": {
+    "display": 4641823,
+    "email": 5932317,
+    "organic_search": 6503803,
+    "paid_search": 10241102,
+    "paid_social": 6362638,
+    "webinar": 5524621,
+    "(no touch found)": 2996646
+   },
+   "position_based": {
+    "display": 4645558,
+    "email": 6303579,
+    "organic_search": 6283836,
+    "paid_search": 10176046,
+    "paid_social": 6467932,
+    "webinar": 5329353,
+    "(no touch found)": 2996646
+   },
+   "w_shaped": {
+    "display": 4754970,
+    "email": 6659449,
+    "organic_search": 6094329,
+    "paid_search": 10087972,
+    "paid_social": 6333088,
+    "webinar": 5276496,
+    "(no touch found)": 2996646
+   },
+   "full_path": {
+    "display": 4540315,
+    "email": 6135564,
+    "organic_search": 6440392,
+    "paid_search": 10128143,
+    "paid_social": 6547293,
+    "webinar": 5414597,
+    "(no touch found)": 2996646
+   },
+   "markov": {
+    "display": 6477251,
+    "email": 6313842,
+    "organic_search": 6701486,
+    "paid_search": 8249130,
+    "paid_social": 7429540,
+    "webinar": 4035055,
+    "(no touch found)": 2996646
+   },
+   "shapley": {
+    "display": 4800099,
+    "email": 6271172,
+    "organic_search": 6376255,
+    "paid_search": 10047180,
+    "paid_social": 6241978,
+    "webinar": 5469620,
+    "(no touch found)": 2996646
+   }
+  }
+ },
+ {
+  "file": "web/public/samples/harvest.csv",
+  "lookback_days": 90,
+  "deals": 400,
+  "net_cents": 51216411,
+  "notices": {},
+  "models": {
+   "first_touch": {
+    "display": 13993073,
+    "email": 7062926,
+    "organic_search": 1877245,
+    "paid_search": 749287,
+    "paid_social": 16650161,
+    "webinar": 8631187,
+    "(no touch found)": 2252532
+   },
+   "last_touch": {
+    "display": 6764057,
+    "email": 8304224,
+    "organic_search": 3225745,
+    "paid_search": 7726320,
+    "paid_social": 15275826,
+    "webinar": 7667707,
+    "(no touch found)": 2252532
+   },
+   "linear": {
+    "display": 11192423,
+    "email": 6988910,
+    "organic_search": 3154742,
+    "paid_search": 4375133,
+    "paid_social": 16055132,
+    "webinar": 7197539,
+    "(no touch found)": 2252532
+   },
+   "time_decay": {
+    "display": 8746608,
+    "email": 7700406,
+    "organic_search": 3380875,
+    "paid_search": 6652010,
+    "paid_social": 15382826,
+    "webinar": 7101154,
+    "(no touch found)": 2252532
+   },
+   "position_based": {
+    "display": 10730071,
+    "email": 7357542,
+    "organic_search": 2804906,
+    "paid_search": 4316095,
+    "paid_social": 16039776,
+    "webinar": 7715489,
+    "(no touch found)": 2252532
+   },
+   "w_shaped": {
+    "display": 11928679,
+    "email": 6762844,
+    "organic_search": 2939545,
+    "paid_search": 3687643,
+    "paid_social": 16304550,
+    "webinar": 7340618,
+    "(no touch found)": 2252532
+   },
+   "full_path": {
+    "display": 10916300,
+    "email": 7022964,
+    "organic_search": 3071767,
+    "paid_search": 4634428,
+    "paid_social": 16006739,
+    "webinar": 7311681,
+    "(no touch found)": 2252532
+   },
+   "markov": {
+    "display": 10653660,
+    "email": 8649473,
+    "organic_search": 4688490,
+    "paid_search": 5730631,
+    "paid_social": 12272811,
+    "webinar": 6968814,
+    "(no touch found)": 2252532
+   },
+   "shapley": {
+    "display": 10932874,
+    "email": 7051120,
+    "organic_search": 3313538,
+    "paid_search": 3992941,
+    "paid_social": 16141730,
+    "webinar": 7531676,
+    "(no touch found)": 2252532
+   }
+  }
+ },
+ {
+  "file": "web/public/samples/harvest.csv",
+  "lookback_days": 14,
+  "deals": 400,
+  "net_cents": 51216411,
+  "notices": {},
+  "models": {
+   "first_touch": {
+    "display": 8970197,
+    "email": 5536400,
+    "organic_search": 3643490,
+    "paid_search": 4800201,
+    "paid_social": 12430237,
+    "webinar": 7125102,
+    "(no touch found)": 8710784
+   },
+   "last_touch": {
+    "display": 6118644,
+    "email": 6923014,
+    "organic_search": 3154121,
+    "paid_search": 6229830,
+    "paid_social": 13070499,
+    "webinar": 7009519,
+    "(no touch found)": 8710784
+   },
+   "linear": {
+    "display": 7463221,
+    "email": 6091666,
+    "organic_search": 3197671,
+    "paid_search": 5732046,
+    "paid_social": 13275989,
+    "webinar": 6745034,
+    "(no touch found)": 8710784
+   },
+   "time_decay": {
+    "display": 6952069,
+    "email": 6355352,
+    "organic_search": 3078457,
+    "paid_search": 6083987,
+    "paid_social": 13274897,
+    "webinar": 6760865,
+    "(no touch found)": 8710784
+   },
+   "position_based": {
+    "display": 7539468,
+    "email": 6188524,
+    "organic_search": 3286867,
+    "paid_search": 5622172,
+    "paid_social": 12978306,
+    "webinar": 6890290,
+    "(no touch found)": 8710784
+   },
+   "w_shaped": {
+    "display": 8197829,
+    "email": 5610693,
+    "organic_search": 3697199,
+    "paid_search": 5360516,
+    "paid_social": 13004056,
+    "webinar": 6635334,
+    "(no touch found)": 8710784
+   },
+   "full_path": {
+    "display": 7753190,
+    "email": 5889953,
+    "organic_search": 3535619,
+    "paid_search": 5593593,
+    "paid_social": 13072342,
+    "webinar": 6660930,
+    "(no touch found)": 8710784
+   },
+   "markov": {
+    "display": 7288389,
+    "email": 7109877,
+    "organic_search": 4540265,
+    "paid_search": 6609058,
+    "paid_social": 11313475,
+    "webinar": 5644563,
+    "(no touch found)": 8710784
+   },
+   "shapley": {
+    "display": 7280450,
+    "email": 6132370,
+    "organic_search": 3201821,
+    "paid_search": 5715744,
+    "paid_social": 13288264,
+    "webinar": 6886978,
+    "(no touch found)": 8710784
+   }
+  }
+ },
+ {
+  "file": "web/public/samples/slow.csv",
+  "lookback_days": 90,
+  "deals": 317,
+  "net_cents": 41218356,
+  "notices": {},
+  "models": {
+   "first_touch": {
+    "display": 3238254,
+    "email": 1468905,
+    "organic_search": 13036530,
+    "paid_search": 4032783,
+    "paid_social": 10168518,
+    "webinar": 8642368,
+    "(no touch found)": 630998
+   },
+   "last_touch": {
+    "display": 6252843,
+    "email": 12812887,
+    "organic_search": 7330468,
+    "paid_search": 3976668,
+    "paid_social": 4919213,
+    "webinar": 5295279,
+    "(no touch found)": 630998
+   },
+   "linear": {
+    "display": 5246225,
+    "email": 6043318,
+    "organic_search": 9995471,
+    "paid_search": 4722832,
+    "paid_social": 7643410,
+    "webinar": 6936102,
+    "(no touch found)": 630998
+   },
+   "time_decay": {
+    "display": 5846657,
+    "email": 10732189,
+    "organic_search": 7947476,
+    "paid_search": 4763053,
+    "paid_social": 5799969,
+    "webinar": 5498014,
+    "(no touch found)": 630998
+   },
+   "position_based": {
+    "display": 4915627,
+    "email": 6806317,
+    "organic_search": 10001165,
+    "paid_search": 4318651,
+    "paid_social": 7558044,
+    "webinar": 6987554,
+    "(no touch found)": 630998
+   },
+   "w_shaped": {
+    "display": 4884664,
+    "email": 5590146,
+    "organic_search": 10041298,
+    "paid_search": 5136635,
+    "paid_social": 8453099,
+    "webinar": 6481516,
+    "(no touch found)": 630998
+   },
+   "full_path": {
+    "display": 5211228,
+    "email": 7252058,
+    "organic_search": 9384103,
+    "paid_search": 4884248,
+    "paid_social": 7574621,
+    "webinar": 6281100,
+    "(no touch found)": 630998
+   },
+   "markov": {
+    "display": 6701199,
+    "email": 7368569,
+    "organic_search": 8033438,
+    "paid_search": 5399938,
+    "paid_social": 7221729,
+    "webinar": 5862485,
+    "(no touch found)": 630998
+   },
+   "shapley": {
+    "display": 5457919,
+    "email": 5174539,
+    "organic_search": 9850987,
+    "paid_search": 5117586,
+    "paid_social": 7772808,
+    "webinar": 7213519,
+    "(no touch found)": 630998
+   }
+  }
+ },
+ {
+  "file": "web/public/samples/slow.csv",
+  "lookback_days": 14,
+  "deals": 317,
+  "net_cents": 41218356,
+  "notices": {},
+  "models": {
+   "first_touch": {
+    "display": 3847253,
+    "email": 6508977,
+    "organic_search": 5943413,
+    "paid_search": 3636097,
+    "paid_social": 5666293,
+    "webinar": 3761834,
+    "(no touch found)": 11854489
+   },
+   "last_touch": {
+    "display": 5124143,
+    "email": 7603686,
+    "organic_search": 6419861,
+    "paid_search": 2591100,
+    "paid_social": 3265442,
+    "webinar": 4359635,
+    "(no touch found)": 11854489
+   },
+   "linear": {
+    "display": 4463128,
+    "email": 7018908,
+    "organic_search": 6026916,
+    "paid_search": 3141250,
+    "paid_social": 4451674,
+    "webinar": 4261991,
+    "(no touch found)": 11854489
+   },
+   "time_decay": {
+    "display": 4651464,
+    "email": 7244008,
+    "organic_search": 6079582,
+    "paid_search": 3014389,
+    "paid_social": 4129296,
+    "webinar": 4245128,
+    "(no touch found)": 11854489
+   },
+   "position_based": {
+    "display": 4466099,
+    "email": 7050843,
+    "organic_search": 6078204,
+    "paid_search": 3132524,
+    "paid_social": 4463153,
+    "webinar": 4173044,
+    "(no touch found)": 11854489
+   },
+   "w_shaped": {
+    "display": 4189179,
+    "email": 7116144,
+    "organic_search": 5711689,
+    "paid_search": 3513019,
+    "paid_social": 4971782,
+    "webinar": 3862054,
+    "(no touch found)": 11854489
+   },
+   "full_path": {
+    "display": 4404565,
+    "email": 7302770,
+    "organic_search": 5867661,
+    "paid_search": 3253068,
+    "paid_social": 4572788,
+    "webinar": 3963015,
+    "(no touch found)": 11854489
+   },
+   "markov": {
+    "display": 5066880,
+    "email": 8116856,
+    "organic_search": 5066101,
+    "paid_search": 3708856,
+    "paid_social": 3946871,
+    "webinar": 3458303,
+    "(no touch found)": 11854489
+   },
+   "shapley": {
+    "display": 4474546,
+    "email": 7056442,
+    "organic_search": 5937214,
+    "paid_search": 3263060,
+    "paid_social": 4342785,
+    "webinar": 4289820,
+    "(no touch found)": 11854489
+   }
+  }
+ },
+ {
+  "file": "web/public/samples/no_effect.csv",
+  "lookback_days": 90,
+  "deals": 186,
+  "net_cents": 23675925,
+  "notices": {},
+  "models": {
+   "first_touch": {
+    "display": 4936954,
+    "email": 5657807,
+    "organic_search": 3063350,
+    "paid_search": 514239,
+    "paid_social": 4114198,
+    "webinar": 1983479,
+    "(no touch found)": 3405898
+   },
+   "last_touch": {
+    "display": 4751173,
+    "email": 5136661,
+    "organic_search": 3002107,
+    "paid_search": 2519337,
+    "paid_social": 3615917,
+    "webinar": 1244832,
+    "(no touch found)": 3405898
+   },
+   "linear": {
+    "display": 4932626,
+    "email": 5313200,
+    "organic_search": 2503598,
+    "paid_search": 1784747,
+    "paid_social": 4023941,
+    "webinar": 1711915,
+    "(no touch found)": 3405898
+   },
+   "time_decay": {
+    "display": 4813360,
+    "email": 5101261,
+    "organic_search": 2469572,
+    "paid_search": 2565589,
+    "paid_social": 3951642,
+    "webinar": 1368603,
+    "(no touch found)": 3405898
+   },
+   "position_based": {
+    "display": 4890333,
+    "email": 5361392,
+    "organic_search": 2873131,
+    "paid_search": 1597753,
+    "paid_social": 3890673,
+    "webinar": 1656745,
+    "(no touch found)": 3405898
+   },
+   "w_shaped": {
+    "display": 4680374,
+    "email": 5342748,
+    "organic_search": 2960433,
+    "paid_search": 1267096,
+    "paid_social": 4022298,
+    "webinar": 1997078,
+    "(no touch found)": 3405898
+   },
+   "full_path": {
+    "display": 4662818,
+    "email": 5307765,
+    "organic_search": 2956000,
+    "paid_search": 1567477,
+    "paid_social": 3920716,
+    "webinar": 1855251,
+    "(no touch found)": 3405898
+   },
+   "markov": {
+    "display": 4481427,
+    "email": 4263112,
+    "organic_search": 3265707,
+    "paid_search": 2830103,
+    "paid_social": 3690108,
+    "webinar": 1739570,
+    "(no touch found)": 3405898
+   },
+   "shapley": {
+    "display": 4779770,
+    "email": 5187663,
+    "organic_search": 2631204,
+    "paid_search": 1739223,
+    "paid_social": 4080329,
+    "webinar": 1851838,
+    "(no touch found)": 3405898
+   }
+  }
+ },
+ {
+  "file": "web/public/samples/no_effect.csv",
+  "lookback_days": 14,
+  "deals": 186,
+  "net_cents": 23675925,
+  "notices": {},
+  "models": {
+   "first_touch": {
+    "display": 4795757,
+    "email": 2945943,
+    "organic_search": 2002795,
+    "paid_search": 2767649,
+    "paid_social": 3366906,
+    "webinar": 660222,
+    "(no touch found)": 7136653
+   },
+   "last_touch": {
+    "display": 3786337,
+    "email": 3895526,
+    "organic_search": 2769356,
+    "paid_search": 2314281,
+    "paid_social": 3054470,
+    "webinar": 719302,
+    "(no touch found)": 7136653
+   },
+   "linear": {
+    "display": 4129777,
+    "email": 3570186,
+    "organic_search": 2304994,
+    "paid_search": 2596699,
+    "paid_social": 3258527,
+    "webinar": 679089,
+    "(no touch found)": 7136653
+   },
+   "time_decay": {
+    "display": 4056417,
+    "email": 3692293,
+    "organic_search": 2312593,
+    "paid_search": 2538223,
+    "paid_social": 3272477,
+    "webinar": 667269,
+    "(no touch found)": 7136653
+   },
+   "position_based": {
+    "display": 4202655,
+    "email": 3521347,
+    "organic_search": 2335321,
+    "paid_search": 2561299,
+    "paid_social": 3233157,
+    "webinar": 685493,
+    "(no touch found)": 7136653
+   },
+   "w_shaped": {
+    "display": 4135376,
+    "email": 3542386,
+    "organic_search": 2417110,
+    "paid_search": 2401790,
+    "paid_social": 3369329,
+    "webinar": 673281,
+    "(no touch found)": 7136653
+   },
+   "full_path": {
+    "display": 4024437,
+    "email": 3650206,
+    "organic_search": 2503222,
+    "paid_search": 2424358,
+    "paid_social": 3254931,
+    "webinar": 682118,
+    "(no touch found)": 7136653
+   },
+   "markov": {
+    "display": 3729869,
+    "email": 3426226,
+    "organic_search": 2421036,
+    "paid_search": 3202236,
+    "paid_social": 2829113,
+    "webinar": 930792,
+    "(no touch found)": 7136653
+   },
+   "shapley": {
+    "display": 4090528,
+    "email": 3599809,
+    "organic_search": 2293004,
+    "paid_search": 2591320,
+    "paid_social": 3285522,
+    "webinar": 679089,
+    "(no touch found)": 7136653
+   }
+  }
+ }
+]

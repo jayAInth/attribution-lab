@@ -1,0 +1,16 @@
+{
+  "comment": "First match wins. Used only when a touch row has no channel. '*' matches anything.",
+  "rules": [
+    {"medium": ["cpc", "ppc", "paidsearch", "paid_search", "sem"], "source": ["facebook", "instagram", "linkedin", "meta", "tiktok", "x", "twitter"], "channel": "paid_social"},
+    {"medium": ["cpc", "ppc", "paidsearch", "paid_search", "sem"], "source": ["*"], "channel": "paid_search"},
+    {"medium": ["paid_social", "paidsocial", "paid-social"], "source": ["*"], "channel": "paid_social"},
+    {"medium": ["display", "banner", "cpm"], "source": ["*"], "channel": "display"},
+    {"medium": ["email", "newsletter"], "source": ["*"], "channel": "email"},
+    {"medium": ["organic"], "source": ["*"], "channel": "organic_search"},
+    {"medium": ["social", "organic_social"], "source": ["*"], "channel": "organic_social"},
+    {"medium": ["affiliate", "partner"], "source": ["*"], "channel": "affiliate"},
+    {"medium": ["referral"], "source": ["*"], "channel": "referral"},
+    {"medium": ["webinar", "event"], "source": ["*"], "channel": "event"}
+  ],
+  "fallback": "unknown"
+}

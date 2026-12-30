@@ -1,0 +1,75 @@
+{
+ "results": [
+  {
+   "id": "101",
+   "properties": {
+    "hs_object_id": "101"
+   },
+   "propertiesWithHistory": {
+    "hs_latest_source": [
+     {
+      "value": "DIRECT_TRAFFIC",
+      "timestamp": "2026-03-10T09:00:00Z",
+      "sourceType": "ANALYTICS"
+     },
+     {
+      "value": "EMAIL_MARKETING",
+      "timestamp": "2026-03-01T09:00:00Z",
+      "sourceType": "ANALYTICS"
+     },
+     {
+      "value": "PAID_SEARCH",
+      "timestamp": "2026-02-01T09:00:00Z",
+      "sourceType": "ANALYTICS"
+     }
+    ],
+    "lifecyclestage": [
+     {
+      "value": "customer",
+      "timestamp": "2026-03-12T10:00:00Z",
+      "sourceType": "ANALYTICS"
+     },
+     {
+      "value": "lead",
+      "timestamp": "2026-02-01T09:05:00Z",
+      "sourceType": "ANALYTICS"
+     }
+    ]
+   },
+   "createdAt": "2026-01-01T00:00:00Z",
+   "updatedAt": "2026-05-01T00:00:00Z",
+   "archived": false
+  },
+  {
+   "id": "102",
+   "properties": {
+    "hs_object_id": "102"
+   },
+   "propertiesWithHistory": {
+    "hs_latest_source": [
+     {
+      "value": "ORGANIC_SEARCH",
+      "timestamp": "2026-01-15T08:00:00.120Z",
+      "sourceType": "ANALYTICS"
+     }
+    ],
+    "lifecyclestage": [
+     {
+      "value": "lead",
+      "timestamp": "2026-01-15T08:05:00Z",
+      "sourceType": "ANALYTICS"
+     }
+    ]
+   },
+   "createdAt": "2026-01-01T00:00:00Z",
+   "updatedAt": "2026-05-01T00:00:00Z",
+   "archived": false
+  }
+ ],
+ "paging": {
+  "next": {
+   "after": "103",
+   "link": "https://api.hubapi.com/crm/objects/2026-09/contacts?after=103"
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+  "about": "Expected cents were worked out by hand from the published rules, not by running the code. Python and TypeScript both have to match them.",
+  "cases": [
+    {
+      "name": "stage dates decide the key touches, not positions",
+      "why": "The first version of this project used the middle touch as the lead and the last touch as the opportunity.",
+      "lookback_days": 90,
+      "csv": "contact_id,timestamp,event,channel,deal_id,amount\nc,2026-01-01T12:00:00Z,touch,social,,\nc,2026-01-02T12:00:00Z,touch,email,,\nc,2026-01-02T13:00:00Z,lead,,,\nc,2026-01-03T12:00:00Z,touch,search,,\nc,2026-01-03T13:00:00Z,opportunity,,D1,\nc,2026-01-04T12:00:00Z,touch,display,,\nc,2026-01-05T12:00:00Z,touch,webinar,,\nc,2026-01-06T12:00:00Z,won,,D1,1000.00\n",
+      "expected": {
+        "first_touch": {"social": 100000},
+        "last_touch": {"webinar": 100000},
+        "linear": {"social": 20000, "email": 20000, "search": 20000, "display": 20000, "webinar": 20000},
+        "position_based": {"social": 40000, "email": 6667, "search": 6667, "display": 6666, "webinar": 40000},
+        "w_shaped": {"social": 30000, "email": 30000, "search": 30000, "display": 5000, "webinar": 5000},
+        "full_path": {"social": 22500, "email": 22500, "search": 22500, "display": 10000, "webinar": 22500},
+        "shapley": {"social": 20000, "email": 20000, "search": 20000, "display": 20000, "webinar": 20000}
+      }
+    },
+    {
+      "name": "time decay halves every 7 days",
+      "lookback_days": 90,
+      "csv": "contact_id,timestamp,event,channel,deal_id,amount\nc,2026-01-01T00:00:00Z,touch,a,,\nc,2026-01-08T00:00:00Z,touch,b,,\nc,2026-01-15T00:00:00Z,touch,c,,\nc,2026-01-20T00:00:00Z,won,,D1,100.00\n",
+      "expected": {"time_decay": {"a": 1429, "b": 2857, "c": 5714}}
+    },
+    {
+      "name": "one touch gets everything under every model",
+      "lookback_days": 90,
+      "csv": "contact_id,timestamp,event,channel,deal_id,amount\nc,2026-01-01T00:00:00Z,touch,a,,\nc,2026-01-20T00:00:00Z,won,,D1,0.01\n",
+      "expected": {
+        "first_touch": {"a": 1}, "last_touch": {"a": 1}, "linear": {"a": 1}, "time_decay": {"a": 1}, "position_based": {"a": 1},
+        "w_shaped": {"a": 1}, "full_path": {"a": 1}, "markov": {"a": 1}, "shapley": {"a": 1}
+      }
+    },
+    {
+      "name": "missing opportunity date: its 30% is left out and the rest is scaled up",
+      "why": "30 : 30 : 10 becomes 3/7, 3/7 and 1/7.",
+      "lookback_days": 90,
+      "csv": "contact_id,timestamp,event,channel,deal_id,amount\nc,2026-01-01T00:00:00Z,touch,a,,\nc,2026-01-02T00:00:00Z,touch,b,,\nc,2026-01-02T01:00:00Z,lead,,,\nc,2026-01-03T00:00:00Z,touch,c,,\nc,2026-01-20T00:00:00Z,won,,D1,70.00\n",
+      "expected": {"w_shaped": {"a": 3000, "b": 3000, "c": 1000}}
+    },
+    {
+      "name": "one touch with two roles gets both parts",
+      "lookback_days": 90,
+      "csv": "contact_id,timestamp,event,channel,deal_id,amount\nc,2026-01-01T00:00:00Z,touch,a,,\nc,2026-01-01T01:00:00Z,lead,,,\nc,2026-01-02T00:00:00Z,touch,b,,\nc,2026-01-02T01:00:00Z,opportunity,,D1,\nc,2026-01-03T00:00:00Z,touch,c,,\nc,2026-01-20T00:00:00Z,won,,D1,100.00\n",
+      "expected": {"w_shaped": {"a": 6000, "b": 3000, "c": 1000}}
+    },
+    {
+      "name": "look-back window includes its first instant and nothing before",
+      "lookback_days": 10,
+      "csv": "contact_id,timestamp,event,channel,deal_id,amount\nc,2026-01-09T23:59:59.999Z,touch,too_early,,\nc,2026-01-10T00:00:00Z,touch,just_in,,\nc,2026-01-20T00:00:00Z,touch,at_close,,\nc,2026-01-20T00:00:00.001Z,touch,too_late,,\nc,2026-01-20T00:00:00Z,won,,D1,10.00\n",
+      "expected": {"linear": {"just_in": 500, "at_close": 500}, "first_touch": {"just_in": 1000}, "last_touch": {"at_close": 1000}}
+    },
+    {
+      "name": "offsets are converted before sorting",
+      "why": "10:00+02:00 is 08:00Z, so it is earlier than 09:00Z although it looks later.",
+      "lookback_days": 90,
+      "csv": "contact_id,timestamp,event,channel,deal_id,amount\nc,2026-07-01T09:00:00Z,touch,second,,\nc,2026-07-01T10:00:00+02:00,touch,first,,\nc,2026-07-02T00:00:00Z,won,,D1,10.00\n",
+      "expected": {"first_touch": {"first": 1000}, "last_touch": {"second": 1000}}
+    },
+    {
+      "name": "refund lowers the credit, several deals share a contact's touches",
+      "lookback_days": 90,
+      "csv": "contact_id,timestamp,event,channel,deal_id,amount\nc,2026-01-01T00:00:00Z,touch,a,,\nc,2026-01-05T00:00:00Z,won,,D1,100.00\nc,2026-01-06T00:00:00Z,touch,b,,\nc,2026-01-07T00:00:00Z,refund,,D1,40.00\nc,2026-01-10T00:00:00Z,won,,D2,50.00\n",
+      "expected": {"linear": {"a": 8500, "b": 2500}, "first_touch": {"a": 11000}, "last_touch": {"a": 6000, "b": 5000}}
+    },
+    {
+      "name": "revenue with no touch is shown and not hidden",
+      "lookback_days": 90,
+      "csv": "contact_id,timestamp,event,channel,deal_id,amount\nc,2026-01-01T00:00:00Z,touch,a,,\nc,2026-01-05T00:00:00Z,won,,D1,10.00\nx,2026-01-05T00:00:00Z,won,,D2,5.00\n",
+      "expected": {"linear": {"a": 1000, "(no touch found)": 500}, "markov": {"a": 1000, "(no touch found)": 500}}
+    },
+    {
+      "name": "repeated visits do not raise a channel's Shapley share",
+      "lookback_days": 90,
+      "csv": "contact_id,timestamp,event,channel,deal_id,amount\nc,2026-01-01T00:00:00Z,touch,email,,\nc,2026-01-02T00:00:00Z,touch,email,,\nc,2026-01-03T00:00:00Z,touch,email,,\nc,2026-01-04T00:00:00Z,touch,search,,\nc,2026-01-05T00:00:00Z,won,,D1,100.00\n",
+      "expected": {"shapley": {"email": 5000, "search": 5000}, "linear": {"email": 7500, "search": 2500}}
+    },
+    {
+      "name": "Markov removal effect",
+      "why": "Three paths: a>b sold, a not sold, b not sold. Sales rate 1/3. The chain gives start a 2/3, start b 1/3, a>b 1/2, a>end 1/2, b>sale 1/2, b>end 1/2. With everything: 2/3*1/2*1/2 + 1/3*1/2 = 1/3. Without a: 1/6, effect 1/2. Without b: 0, effect 1. Split 1:2.",
+      "lookback_days": 90,
+      "csv": "contact_id,timestamp,event,channel,deal_id,amount\nc,2026-01-01T00:00:00Z,touch,a,,\nc,2026-01-02T00:00:00Z,touch,b,,\nc,2026-01-05T00:00:00Z,won,,D1,90.00\nx,2026-01-01T00:00:00Z,touch,a,,\ny,2026-01-01T00:00:00Z,touch,b,,\n",
+      "expected": {"markov": {"a": 3000, "b": 6000}}
+    }
+  ]
+}

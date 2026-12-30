@@ -1,0 +1,48 @@
+[project]
+name = "attribution-lab"
+version = "0.1.0"
+description = "Compare marketing attribution models in exact cents, and see how much the answer depends on the model."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+  "httpx>=0.28,<1",
+  "mcp>=2.4,<3",
+  "opentelemetry-api>=1.40,<2",
+  "pydantic>=2.12,<3",
+]
+
+[project.scripts]
+attribution-lab = "attribution_lab.cli:main"
+
+[dependency-groups]
+dev = [
+  "hypothesis>=6.170",
+  "mypy>=2.5",
+  "opentelemetry-sdk>=1.40,<2",
+  "pytest>=9.2",
+  "ruff>=0.17",
+]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/attribution_lab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --strict-markers"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "DTZ"]
+
+[tool.mypy]
+strict = true
+files = ["src", "evals"]
