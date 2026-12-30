@@ -20,7 +20,9 @@ const LIVE_OFF = "http://localhost:3154";
 const upload = (page: Page, name: string, text: string | Buffer) =>
   page.locator("input[type=file]").setInputFiles({ name, mimeType: "text/csv", buffer: Buffer.from(text) });
 const fits = async (page: Page) => expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
-const accessible = async (page: Page, not: string[] = []) => expect((await new AxeBuilder({ page }).disableRules(not).analyze()).violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" ")}`)).toEqual([]);
+// Colours are only final when a window has finished fading in.
+const settled = (page: Page) => page.evaluate(() => Promise.all(document.getAnimations().filter((a) => a.effect?.getComputedTiming().iterations !== Infinity).map((a) => a.finished.catch(() => {}))).then(() => {}));
+const accessible = async (page: Page, not: string[] = []) => (await settled(page), expect((await new AxeBuilder({ page }).disableRules(not).analyze()).violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(" ")}`)).toEqual([]));
 const title = (page: Page) => page.getByRole("heading", { level: 1 });
 const dataMenu = (page: Page) => title(page).getByRole("button");
 const tile = (page: Page, name: RegExp) => page.getByRole("region", { name: "Key figures" }).getByRole("button", { name });
