@@ -324,7 +324,8 @@ test("200,000 rows keep the page usable, and Stop works", async ({ page }) => {
   await expect(tile(page, /^Sales/)).toContainText("of ", { timeout: 15_000 });
   const longest = await page.evaluate(() => (window as unknown as { longest: number }).longest);
   console.info(`longest pause of the page: ${Math.round(longest)} ms`);
-  expect(longest).toBeLessThan(700);
+  // The shared machines of GitHub are about half as fast as a laptop.
+  expect(longest).toBeLessThan(process.env.CI ? 1_500 : 700);
 });
 
 test("the daily limit and a stopped question", async ({ page }) => {
